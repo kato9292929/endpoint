@@ -8,6 +8,7 @@ import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, rmSync } from "nod
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { mergeEndpoints } from "../util";
+import { mapAgentToolsListing } from "../fetchers/agent-tools";
 import {
   fetchX402scan,
   getLastX402scanRun,
@@ -64,6 +65,30 @@ test("mergeEndpoints unions sources and carries the winning popularity metric", 
   assert.deepEqual(m.source.sort(), ["x402-inc", "x402scan"]);
   assert.equal(m.popularity, 999);
   assert.equal(m.popularity_metric, "x402scan:toolCalls");
+});
+
+test("Agent Tools canonicalizes network aliases and retains its link after merging", () => {
+  const agent = mapAgentToolsListing({
+    url: "https://x.example/a",
+    name: "Shared endpoint",
+    slug: "shared-endpoint",
+    chains: ["base", "eip155:8453", "solana", "solana-mainnet", "solana:5eyk"],
+    last_seen: 1_767_225_600,
+  });
+  assert.ok(agent);
+  assert.deepEqual(agent.networks, ["Base", "Solana"]);
+
+  const newer = ep({
+    networks: ["Solana"],
+    source_url: "https://x402scan.com/server/shared",
+    last_seen: "2026-02-01T00:00:00.000Z",
+  });
+  for (const merged of [mergeEndpoints(agent, newer), mergeEndpoints(newer, agent)]) {
+    assert.deepEqual(new Set(merged.networks), new Set(["Base", "Solana"]));
+    assert.equal(merged.networks.length, 2);
+    assert.equal(merged.source_url, newer.source_url);
+    assert.equal(merged.source_urls?.["agent-tools"], "https://agent-tools.cloud/services/shared-endpoint");
+  }
 });
 
 test("mergeEndpoints carries health/verification when only one side has them", () => {

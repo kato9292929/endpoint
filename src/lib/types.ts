@@ -48,7 +48,8 @@ export type Endpoint = {
   // When the same URL appears in multiple directories the records are
   // merged and `source` holds every directory it was seen in.
   source: DirectorySource[];
-  source_url: string; // URL in the originating directory
+  source_url: string; // primary URL in the originating directory
+  source_urls?: Partial<Record<DirectorySource, string>>; // individual directory listing URLs
   last_seen: string; // ISO 8601
   // Upstream popularity signal (e.g. x402scan cumulative tool calls). Absent
   // when no source provides one. `popularity_metric` names what it counted;

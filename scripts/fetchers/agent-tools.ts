@@ -2,6 +2,7 @@
 // https://agent-tools.cloud/terms
 import { CATEGORIES, type Category, type Endpoint } from "../../src/lib/types";
 import { hashId, sleep } from "../util";
+import { networkDisplay } from "../x402-discovery";
 
 const DIRECTORY = "https://agent-tools.cloud";
 const PAGE_SIZE = 250;
@@ -35,12 +36,14 @@ export function mapAgentToolsListing(row: Listing): Endpoint | null {
   const price = typeof amount === "number" && Number.isFinite(amount) &&
     amount >= 0 && amount === row.price_max && row.currency
     ? { amount, currency: row.currency, unit: "per-call" } : undefined;
+  const sourceUrl = `${DIRECTORY}/services/${encodeURIComponent(row.slug)}`;
+  const networks = (row.chains ?? []).map(networkDisplay).filter(network => network !== null);
   return {
     id: hashId(url.href), url: url.href, name: row.name, description: row.description || "",
-    category, networks: [...new Set((row.chains ?? []).map(chain =>
-      chain === "base" || chain === "eip155:8453" ? "Base" : chain))],
+    category, networks: [...new Set(networks)],
     protocols: ["x402"], source: ["agent-tools"],
-    source_url: `${DIRECTORY}/services/${encodeURIComponent(row.slug)}`,
+    source_url: sourceUrl,
+    source_urls: { "agent-tools": sourceUrl },
     last_seen: seen.toISOString(), ...(price ? { price } : {}),
   };
 }
