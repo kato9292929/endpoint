@@ -206,6 +206,14 @@ test("pageSubset keeps a URL that several directories list", () => {
   assert.ok(picked.some((e) => e.id === "shared"));
 });
 
+test("pageSubset caps Agent Tools rows together with x402scan rows", () => {
+  const seed = ep({ id: "seed", source: ["x402-inc"], last_seen: "2020-01-01T00:00:00Z" });
+  const agentTools = ep({ id: "agent", source: ["agent-tools"], last_seen: "2026-11-30T00:00:00Z" });
+  const scan = ep({ id: "scan", source: ["x402scan"], last_seen: "2026-11-29T00:00:00Z" });
+  const shared = ep({ id: "shared", source: ["agent-tools", "x402scan"], last_seen: "2026-11-28T00:00:00Z" });
+  assert.deepEqual(pageSubset([seed, agentTools, scan, shared], 2).map(row => row.id).sort(), ["agent", "seed"]);
+});
+
 test("pageSubset is a no-op under the cap", () => {
   const eps = [ep({ id: "a" }), ep({ id: "b" })];
   assert.equal(pageSubset(eps, 10).length, 2);

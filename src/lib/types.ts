@@ -18,6 +18,7 @@ export type DirectorySource =
   | "x402scan"
   | "onyx-bazaar"
   | "agentic-market"
+  | "agent-tools"
   | "pay-sh"
   | "ampersend"
   | "visa-cli"
@@ -161,6 +162,7 @@ export const DIRECTORY_SOURCES: DirectorySource[] = [
   "x402scan",
   "onyx-bazaar",
   "agentic-market",
+  "agent-tools",
   "pay-sh",
   "ampersend",
   "visa-cli",
@@ -181,6 +183,7 @@ export const DIRECTORY_META: Record<
     label: "Onyx Bazaar",
     home: "https://onyx-actions.onrender.com/bazaar",
   },
+  "agent-tools": { label: "agent-tools.cloud", home: "https://agent-tools.cloud" },
   "agentic-market": { label: "Agentic.Market", home: "https://agentic.market" },
   "pay-sh": { label: "Pay.sh", home: "https://pay.sh" },
   ampersend: { label: "Ampersend", home: "https://app.ampersend.ai/discover" },

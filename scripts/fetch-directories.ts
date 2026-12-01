@@ -30,6 +30,7 @@ import { fetchX402Inc } from "./fetchers/x402-inc";
 import { fetchX402scan, getLastX402scanRun } from "./fetchers/x402scan";
 import { fetchOnyxBazaar } from "./fetchers/onyx-bazaar";
 import { fetchAgenticMarket } from "./fetchers/agentic-market";
+import { fetchAgentTools } from "./fetchers/agent-tools";
 import { fetchPaySh } from "./fetchers/pay-sh";
 import { fetchAmpersend } from "./fetchers/ampersend";
 import { fetchVisaCli } from "./fetchers/visa-cli";
@@ -97,6 +98,7 @@ const FETCHERS: NamedFetcher[] = [
   },
   { name: "onyx-bazaar", run: fetchOnyxBazaar, expectNonEmpty: true },
   { name: "pay-sh", run: fetchPaySh, expectNonEmpty: true },
+  { name: "agent-tools", run: fetchAgentTools, expectNonEmpty: true },
   { name: "agentic-market", run: fetchAgenticMarket, expectNonEmpty: false },
   { name: "ampersend", run: fetchAmpersend, expectNonEmpty: false },
   { name: "visa-cli", run: fetchVisaCli, expectNonEmpty: false },
