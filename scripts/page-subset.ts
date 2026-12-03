@@ -17,19 +17,15 @@ import type { Endpoint } from "../src/lib/types";
 export const PAGE_SUBSET_MAX = 20_000;
 
 export const SUBSET_RULE =
-  "every non-x402scan endpoint, then the most recently updated x402scan ones (last_seen desc) up to subset_limit";
+  "endpoints from smaller directories, then the newest bulk-source endpoints (last_seen desc) up to subset_limit";
 
 /**
  * Pick the endpoints the page file may carry.
  *
- * The old behaviour was "the first 20,000 x402scan rows by lastUpdated desc",
- * so the freshest 20,000 is what keeps the deployed page equivalent. Two
- * departures, both deliberate:
- *  - Endpoints from the other directories are always kept. There are under a
- *    hundred of them, and the x402-inc seed is featured in the UI — dropping
- *    it because its last_seen is old would be a visible regression.
- *  - Selection happens after the cross-source merge, so a URL that several
- *    directories list counts once and is never dropped as "just x402scan".
+ * Keep endpoints from smaller directories, including featured seed entries.
+ * Bulk sources share the remaining space, ordered by last_seen. After
+ * cross-directory merging, an endpoint also listed by a smaller directory
+ * still belongs in the first group.
  */
 export function pageSubset(
   endpoints: Endpoint[],
@@ -40,7 +36,8 @@ export function pageSubset(
   const others: Endpoint[] = [];
   const scan: Endpoint[] = [];
   for (const e of endpoints) {
-    (e.source.length === 1 && e.source[0] === "x402scan" ? scan : others).push(e);
+    const bulkOnly = e.source.length > 0 && e.source.every(source => source === "x402scan" || source === "agent-tools");
+    (bulkOnly ? scan : others).push(e);
   }
 
   // Freshest first, then fill whatever room the other directories leave.
