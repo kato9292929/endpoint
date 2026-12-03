@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T02:31:35.774Z",
+  "generated_at": "2026-12-03T07:31:09.038Z",
   "status": "ok",
-  "scanned": 228496,
+  "scanned": 232509,
   "subset": false,
   "qualifying_reasons": [
     "brand",
@@ -9,11 +9,11 @@
     "ranked"
   ],
   "counts": {
-    "services": 410,
-    "endpoints": 52762,
-    "first_party": 387,
+    "services": 414,
+    "endpoints": 53390,
+    "first_party": 391,
     "third_party": 23,
-    "with_logo": 359
+    "with_logo": 362
   },
   "services": [
     {
@@ -763,7 +763,7 @@
         "brand"
       ],
       "logo": "/logos/perplexity-via.png",
-      "url": "https://perplexity.x402.paywithlocus.com/perplexity/embed"
+      "url": "https://perplexity.x402.paywithlocus.com/perplexity/context-embed"
     },
     {
       "slug": "tavily-via",
@@ -1271,11 +1271,11 @@
       "name": "Taifoon",
       "party": "1P",
       "domain": "taifoon.dev",
-      "category": "messaging",
-      "endpoints": 762,
-      "priced": 226,
+      "category": "data",
+      "endpoints": 773,
+      "priced": 229,
       "priceMin": 0.001,
-      "priceMedian": 0.001918,
+      "priceMedian": 0.001775,
       "networks": [
         "Base",
         "Solana"
@@ -1355,8 +1355,8 @@
       "party": "1P",
       "domain": "minia2a.uk",
       "category": "search",
-      "endpoints": 639,
-      "priced": 639,
+      "endpoints": 641,
+      "priced": 641,
       "priceMin": 0.001,
       "priceMedian": 0.01,
       "networks": [
@@ -1424,6 +1424,38 @@
       "url": "https://api.magentlab.com/api/calc/has-bled"
     },
     {
+      "slug": "tiny-place-network-api",
+      "name": "tiny.place Network API",
+      "party": "1P",
+      "domain": "ngrok-free.dev",
+      "category": "data",
+      "endpoints": 577,
+      "priced": 350,
+      "priceMin": 0.0001,
+      "priceMedian": 0.01,
+      "networks": [
+        "Base",
+        "Solana"
+      ],
+      "hosts": [
+        "carlotta-prealtar-undaintily.ngrok-free.dev",
+        "soo-lichenologic-wan.ngrok-free.dev",
+        "truck-justly-babbling.ngrok-free.dev",
+        "cornhusk-rely-preformed.ngrok-free.dev",
+        "nickname-trident-driveway.ngrok-free.dev",
+        "stride-shawl-affront.ngrok-free.dev",
+        "surprise-trimming-uptake.ngrok-free.dev",
+        "upturned-penniless-obedient.ngrok-free.dev"
+      ],
+      "hostCount": 43,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/tiny-place-network-api.png",
+      "url": "https://zealous-unburned-tameness.ngrok-free.dev/status"
+    },
+    {
       "slug": "2s",
       "name": "2s",
       "party": "1P",
@@ -1473,38 +1505,6 @@
       ],
       "logo": "/logos/x402node.ico",
       "url": "https://web.x402node.dev/api/social-lookup"
-    },
-    {
-      "slug": "tiny-place-network-api",
-      "name": "tiny.place Network API",
-      "party": "1P",
-      "domain": "ngrok-free.dev",
-      "category": "data",
-      "endpoints": 524,
-      "priced": 297,
-      "priceMin": 0.0001,
-      "priceMedian": 0.01,
-      "networks": [
-        "Base",
-        "Solana"
-      ],
-      "hosts": [
-        "carlotta-prealtar-undaintily.ngrok-free.dev",
-        "soo-lichenologic-wan.ngrok-free.dev",
-        "cornhusk-rely-preformed.ngrok-free.dev",
-        "nickname-trident-driveway.ngrok-free.dev",
-        "stride-shawl-affront.ngrok-free.dev",
-        "surprise-trimming-uptake.ngrok-free.dev",
-        "upturned-penniless-obedient.ngrok-free.dev",
-        "constructible-interpleural-boris.ngrok-free.dev"
-      ],
-      "hostCount": 41,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/tiny-place-network-api.png",
-      "url": "https://zealous-unburned-tameness.ngrok-free.dev/status"
     },
     {
       "slug": "jarvisclaw-api",
@@ -1569,9 +1569,9 @@
       "name": "APEX Faucet",
       "party": "1P",
       "domain": "apexfaucet.xyz",
-      "category": "compute",
-      "endpoints": 400,
-      "priced": 400,
+      "category": "trading",
+      "endpoints": 405,
+      "priced": 405,
       "priceMin": 0.001,
       "priceMedian": 0.003,
       "networks": [
@@ -2191,6 +2191,30 @@
       "url": "https://api.locus.report/api/property-update-jobs/%7Bid%7D"
     },
     {
+      "slug": "specstream-api",
+      "name": "SpecStream API",
+      "party": "1P",
+      "domain": "specstream.ai",
+      "category": "compute",
+      "endpoints": 227,
+      "priced": 18,
+      "priceMin": 0.002,
+      "priceMedian": 0.05,
+      "networks": [
+        "Base"
+      ],
+      "hosts": [
+        "api.specstream.ai"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/specstream-api.ico",
+      "url": "https://api.specstream.ai/v1/browser/sessions/%7Bid%7D/live"
+    },
+    {
       "slug": "blockrun",
       "name": "BlockRun",
       "party": "1P",
@@ -2216,6 +2240,30 @@
       ],
       "logo": "/logos/blockrun.png",
       "url": "http://sol.blockrun.ai/api/v1/chat/completions"
+    },
+    {
+      "slug": "x402-gateway",
+      "name": "x402-gateway",
+      "party": "1P",
+      "domain": "freeq.one",
+      "category": "messaging",
+      "endpoints": 220,
+      "priced": 216,
+      "priceMin": 0,
+      "priceMedian": 0.003,
+      "networks": [
+        "Base"
+      ],
+      "hosts": [
+        "x402.freeq.one"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/x402-gateway.png",
+      "url": "https://x402.freeq.one/tools/cargo_run/result/%7Bjob_id%7D"
     },
     {
       "slug": "xynaptic-io",
@@ -2342,30 +2390,6 @@
       "url": "https://stablesocial.dev/api/sc/detect-age-gender"
     },
     {
-      "slug": "specstream-api",
-      "name": "SpecStream API",
-      "party": "1P",
-      "domain": "specstream.ai",
-      "category": "compute",
-      "endpoints": 211,
-      "priced": 2,
-      "priceMin": 0.002,
-      "priceMedian": 0.0045000000000000005,
-      "networks": [
-        "Base"
-      ],
-      "hosts": [
-        "api.specstream.ai"
-      ],
-      "hostCount": 1,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/specstream-api.ico",
-      "url": "https://api.specstream.ai/v1/browser/sessions/%7Bid%7D/downloads"
-    },
-    {
       "slug": "x402engine",
       "name": "x402engine",
       "party": "1P",
@@ -2415,6 +2439,56 @@
       ],
       "logo": "/logos/fastx402.ico",
       "url": "https://lab.fastx402.tools/token-units"
+    },
+    {
+      "slug": "gadgethumans-api-hub",
+      "name": "GadgetHumans API Hub",
+      "party": "1P",
+      "domain": "gadgethumans.com",
+      "category": "data",
+      "endpoints": 203,
+      "priced": 200,
+      "priceMin": 0.001,
+      "priceMedian": 0.002,
+      "networks": [
+        "Base",
+        "Solana"
+      ],
+      "hosts": [
+        "api.gadgethumans.com"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/gadgethumans-api-hub.png",
+      "url": "https://api.gadgethumans.com/tools"
+    },
+    {
+      "slug": "quantum-atlas-api",
+      "name": "Quantum Atlas API",
+      "party": "1P",
+      "domain": "quantumatlas.xyz",
+      "category": "data",
+      "endpoints": 198,
+      "priced": 146,
+      "priceMin": 0.002,
+      "priceMedian": 0.04,
+      "networks": [
+        "Base",
+        "Solana"
+      ],
+      "hosts": [
+        "x402.quantumatlas.xyz"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/quantum-atlas-api.svg",
+      "url": "https://x402.quantumatlas.xyz/embed/snippet"
     },
     {
       "slug": "stack-facts",
@@ -2478,8 +2552,8 @@
       "party": "1P",
       "domain": "1gateway.dev",
       "category": "data",
-      "endpoints": 183,
-      "priced": 149,
+      "endpoints": 187,
+      "priced": 153,
       "priceMin": 0.002,
       "priceMedian": 0.0045,
       "networks": [
@@ -2521,30 +2595,6 @@
       ],
       "logo": "/logos/scrapling-data.png",
       "url": "https://scraplingdata.xyz/v1/card/success"
-    },
-    {
-      "slug": "x402-gateway",
-      "name": "x402-gateway",
-      "party": "1P",
-      "domain": "freeq.one",
-      "category": "messaging",
-      "endpoints": 180,
-      "priced": 176,
-      "priceMin": 0,
-      "priceMedian": 0.004,
-      "networks": [
-        "Base"
-      ],
-      "hosts": [
-        "x402.freeq.one"
-      ],
-      "hostCount": 1,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/x402-gateway.png",
-      "url": "https://x402.freeq.one/health"
     },
     {
       "slug": "code402",
@@ -2723,6 +2773,30 @@
       "url": "https://rotaryagency.uk/api/crypto/price"
     },
     {
+      "slug": "omenz",
+      "name": "OMENZ",
+      "party": "1P",
+      "domain": "omenz.org",
+      "category": "data",
+      "endpoints": 144,
+      "priced": 144,
+      "priceMin": 0.002,
+      "priceMedian": 0.002,
+      "networks": [
+        "Base"
+      ],
+      "hosts": [
+        "omenz.org"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": null,
+      "url": "https://www.omenz.org/api/tollbooth/v1/loadout/compile"
+    },
+    {
       "slug": "x402stock",
       "name": "x402stock",
       "party": "1P",
@@ -2794,30 +2868,6 @@
       ],
       "logo": "/logos/claw402.ico",
       "url": "https://claw402.ai/api/v1/vergex/whale-flashes"
-    },
-    {
-      "slug": "omenz",
-      "name": "OMENZ",
-      "party": "1P",
-      "domain": "omenz.org",
-      "category": "data",
-      "endpoints": 138,
-      "priced": 138,
-      "priceMin": 0.002,
-      "priceMedian": 0.002,
-      "networks": [
-        "Base"
-      ],
-      "hosts": [
-        "omenz.org"
-      ],
-      "hostCount": 1,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": null,
-      "url": "https://www.omenz.org/api/tollbooth/v1/loadout/simulate"
     },
     {
       "slug": "answerpool",
@@ -3584,6 +3634,31 @@
       "url": "https://agent.pocket.network/v1/agentsearch-web-render-v1"
     },
     {
+      "slug": "horizon-pulse",
+      "name": "Horizon Pulse",
+      "party": "1P",
+      "domain": "horizonpulse.dev",
+      "category": "data",
+      "endpoints": 95,
+      "priced": 92,
+      "priceMin": 0.001838,
+      "priceMedian": 0.009594499999999999,
+      "networks": [
+        "Base",
+        "Solana"
+      ],
+      "hosts": [
+        "horizonpulse.dev"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/horizon-pulse.ico",
+      "url": "https://horizonpulse.dev/api/feedback"
+    },
+    {
       "slug": "chainray",
       "name": "ChainRay",
       "party": "1P",
@@ -3828,31 +3903,6 @@
       ],
       "logo": "/logos/maxwellinternational-ai.svg",
       "url": "https://api.maxwellinternational.ai/v1/x402/endpoint/check"
-    },
-    {
-      "slug": "quantumatlas-xyz",
-      "name": "quantumatlas.xyz",
-      "party": "1P",
-      "domain": "quantumatlas.xyz",
-      "category": "compute",
-      "endpoints": 86,
-      "priced": 40,
-      "priceMin": 0.01,
-      "priceMedian": 0.05,
-      "networks": [
-        "Base",
-        "Solana"
-      ],
-      "hosts": [
-        "x402.quantumatlas.xyz"
-      ],
-      "hostCount": 1,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/quantumatlas-xyz.svg",
-      "url": "https://x402.quantumatlas.xyz/embed/snippet"
     },
     {
       "slug": "oblique-markets",
@@ -5250,6 +5300,30 @@
       "url": "https://vibesprings.net/api/trends/competitors"
     },
     {
+      "slug": "imgfactory",
+      "name": "imgfactory",
+      "party": "1P",
+      "domain": "tmp.now",
+      "category": "messaging",
+      "endpoints": 46,
+      "priced": 46,
+      "priceMin": 0.01,
+      "priceMedian": 0.02,
+      "networks": [
+        "Base"
+      ],
+      "hosts": [
+        "racing-gust-ir4bfxs.tmp.now"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/imgfactory.ico",
+      "url": "https://racing-gust-ir4bfxs.tmp.now/v1/jp/thumb-644x910"
+    },
+    {
       "slug": "rever",
       "name": "Rever",
       "party": "1P",
@@ -6037,6 +6111,30 @@
       ],
       "logo": "/logos/mayim-agent-gigs.svg",
       "url": "https://kari.mayim-mayim.com/api/agent/activity-map/v1/purchases/%7Bid%7D/replacement"
+    },
+    {
+      "slug": "qodn-site",
+      "name": "qodn.site",
+      "party": "1P",
+      "domain": "qodn.site",
+      "category": "data",
+      "endpoints": 34,
+      "priced": 30,
+      "priceMin": 0.001,
+      "priceMedian": 0.002,
+      "networks": [
+        "Base"
+      ],
+      "hosts": [
+        "x402.qodn.site"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": null,
+      "url": "https://x402.qodn.site/health"
     },
     {
       "slug": "syra",
@@ -7966,6 +8064,30 @@
       "url": "https://api.builtwith.com/x402/list-pass/pro"
     },
     {
+      "slug": "stablecoingateways-com",
+      "name": "stablecoingateways.com",
+      "party": "1P",
+      "domain": "stablecoingateways.com",
+      "category": "search",
+      "endpoints": 14,
+      "priced": 14,
+      "priceMin": 0.001,
+      "priceMedian": 0.002,
+      "networks": [
+        "Base"
+      ],
+      "hosts": [
+        "api.stablecoingateways.com"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/stablecoingateways-com.svg",
+      "url": "https://api.stablecoingateways.com/v1/counterparty-check"
+    },
+    {
       "slug": "stockwaves",
       "name": "StockWaves",
       "party": "1P",
@@ -8038,30 +8160,6 @@
       ],
       "logo": "/logos/crushrewards-dev.ico",
       "url": "https://api.crushrewards.dev/v1/analyst/category-summary"
-    },
-    {
-      "slug": "horizon-pulse",
-      "name": "Horizon Pulse",
-      "party": "1P",
-      "domain": "horizonpulse.dev",
-      "category": "data",
-      "endpoints": 13,
-      "priced": 13,
-      "priceMin": 0.005,
-      "priceMedian": 0.015,
-      "networks": [
-        "Base"
-      ],
-      "hosts": [
-        "horizonpulse.dev"
-      ],
-      "hostCount": 1,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/horizon-pulse.ico",
-      "url": "https://horizonpulse.dev/api/search"
     },
     {
       "slug": "linked-panda",
