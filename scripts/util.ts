@@ -49,6 +49,9 @@ export function mergeEndpoints(a: Endpoint, b: Endpoint): Endpoint {
     networks: union(a.networks, b.networks),
     protocols: union(a.protocols, b.protocols),
     source: union(a.source, b.source) as Endpoint["source"],
+    ...(older.source_urls || newer.source_urls
+      ? { source_urls: { ...older.source_urls, ...newer.source_urls } }
+      : {}),
     // Prefer a description if the newer one is empty.
     description: newer.description || older.description,
     price: newer.price ?? older.price,
