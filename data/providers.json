@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T16:03:55.067Z",
+  "generated_at": "2026-12-07T19:36:41.567Z",
   "status": "ok",
   "source": "data/endpoints_full.json.gz",
-  "scanned": 245511,
+  "scanned": 249710,
   "subset": false,
   "firstParty": [
     {
@@ -100,10 +100,10 @@
     {
       "host": "api.venice.ai",
       "name": "Venice API Docs",
-      "count": 27,
-      "priced": 24,
-      "priceMedian": 10,
-      "topCategory": "media",
+      "count": 25,
+      "priced": 1,
+      "priceMedian": 5,
+      "topCategory": "compute",
       "networks": [
         "Base",
         "Solana"
@@ -112,8 +112,8 @@
         "pay-sh",
         "x402scan"
       ],
-      "sampleId": "57a8e4e651b375b3",
-      "url": "https://api.venice.ai/api/v1/x402/transactions/%7BwalletAddress%7D",
+      "sampleId": "4c767c6ed19cf835",
+      "url": "https://api.venice.ai/api/v1/augment/search",
       "brand": "Venice.ai"
     },
     {
@@ -331,8 +331,8 @@
         "pay-sh",
         "x402scan"
       ],
-      "sampleId": "d8ef840924738136",
-      "url": "http://sol.blockrun.ai/api/v1/chat/completions",
+      "sampleId": "08879bfc9fc4f4ee",
+      "url": "https://sol.blockrun.ai",
       "brand": null
     },
     {
