@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T18:42:24.425Z",
+  "generated_at": "2026-12-09T21:09:34.752Z",
   "status": "ok",
   "source": "data/endpoints_full.json.gz",
-  "scanned": 252836,
+  "scanned": 262731,
   "subset": false,
   "firstParty": [
     {
@@ -262,6 +262,25 @@
       "brand": null
     },
     {
+      "host": "glim.sh",
+      "name": "glim.sh - give your AI agent live data from across the web",
+      "count": 91,
+      "priced": 76,
+      "priceMedian": 0.005,
+      "topCategory": "search",
+      "networks": [
+        "Base",
+        "Solana"
+      ],
+      "sources": [
+        "pay-sh",
+        "x402scan"
+      ],
+      "sampleId": "043ddab819fabf99",
+      "url": "https://glim.sh",
+      "brand": null
+    },
+    {
       "host": "app.earnfi.fun",
       "name": "EarnFi – Hire Humans or AI Agents and Earn | Micro Tasks, Jobs, Campaigns, Contests",
       "count": 79,
@@ -277,25 +296,6 @@
       ],
       "sampleId": "79f7e73deb4858c9",
       "url": "https://app.earnfi.fun/api/ai-agent/v1/work/reviews/mine",
-      "brand": null
-    },
-    {
-      "host": "glim.sh",
-      "name": "glim.sh - give your AI agent live data from across the web",
-      "count": 35,
-      "priced": 35,
-      "priceMedian": 0.004,
-      "topCategory": "search",
-      "networks": [
-        "Base",
-        "Solana"
-      ],
-      "sources": [
-        "pay-sh",
-        "x402scan"
-      ],
-      "sampleId": "043ddab819fabf99",
-      "url": "https://glim.sh",
       "brand": null
     },
     {
