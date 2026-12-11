@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T23:04:51.875Z",
+  "generated_at": "2026-12-11T23:56:13.156Z",
   "status": "ok",
-  "scanned": 274824,
+  "scanned": 286179,
   "subset": false,
   "qualifying_reasons": [
     "brand",
@@ -9,11 +9,11 @@
     "ranked"
   ],
   "counts": {
-    "services": 436,
-    "endpoints": 56498,
-    "first_party": 413,
+    "services": 437,
+    "endpoints": 56610,
+    "first_party": 414,
     "third_party": 23,
-    "with_logo": 383
+    "with_logo": 384
   },
   "services": [
     {
@@ -789,7 +789,7 @@
         "brand"
       ],
       "logo": "/logos/tavily-via.ico",
-      "url": "https://tavily.x402.paywithlocus.com/tavily/crawl"
+      "url": "https://tavily.x402.paywithlocus.com/tavily/map"
     },
     {
       "slug": "alchemy-via",
@@ -1247,8 +1247,8 @@
       "party": "1P",
       "domain": "glyphcall.com",
       "category": "compute",
-      "endpoints": 837,
-      "priced": 835,
+      "endpoints": 839,
+      "priced": 837,
       "priceMin": 0.001,
       "priceMedian": 0.003,
       "networks": [
@@ -1266,7 +1266,7 @@
         "ranked"
       ],
       "logo": "/logos/free-text-to-speech.svg",
-      "url": "https://api.glyphcall.com/v1/models"
+      "url": "https://api.glyphcall.com/v1/audio/voices"
     },
     {
       "slug": "agentutility",
@@ -1299,10 +1299,10 @@
       "party": "1P",
       "domain": "taifoon.dev",
       "category": "messaging",
-      "endpoints": 772,
-      "priced": 217,
+      "endpoints": 780,
+      "priced": 225,
       "priceMin": 0.000034,
-      "priceMedian": 0.00123,
+      "priceMedian": 0.001452,
       "networks": [
         "Base",
         "Solana"
@@ -1407,8 +1407,8 @@
       "party": "1P",
       "domain": "minia2a.uk",
       "category": "search",
-      "endpoints": 652,
-      "priced": 652,
+      "endpoints": 660,
+      "priced": 660,
       "priceMin": 0.001,
       "priceMedian": 0.01,
       "networks": [
@@ -1424,7 +1424,7 @@
         "ranked"
       ],
       "logo": "/logos/minia2a-uk.svg",
-      "url": "https://minia2a.uk/x402/cron-next"
+      "url": "https://minia2a.uk/x402/hash-generator"
     },
     {
       "slug": "magentlab-com",
@@ -1565,8 +1565,8 @@
       "party": "1P",
       "domain": "ts.net",
       "category": "compute",
-      "endpoints": 476,
-      "priced": 446,
+      "endpoints": 481,
+      "priced": 451,
       "priceMin": 0.001,
       "priceMedian": 0.01,
       "networks": [
@@ -1597,8 +1597,8 @@
       "party": "1P",
       "domain": "apexfaucet.xyz",
       "category": "trading",
-      "endpoints": 467,
-      "priced": 467,
+      "endpoints": 470,
+      "priced": 470,
       "priceMin": 0.001,
       "priceMedian": 0.004,
       "networks": [
@@ -1614,7 +1614,7 @@
         "ranked"
       ],
       "logo": "/logos/apex-faucet.ico",
-      "url": "https://apexfaucet.xyz/api/x402/scroll-pool-health"
+      "url": "https://apexfaucet.xyz/api/x402/celo-pool-health"
     },
     {
       "slug": "gedx402-search",
@@ -1696,6 +1696,31 @@
       ],
       "logo": "/logos/ddg-agent-payable-services.png",
       "url": "https://agents.daedalusdevelopmentgroup.com/wallets.md"
+    },
+    {
+      "slug": "x402-gateway",
+      "name": "x402-gateway",
+      "party": "1P",
+      "domain": "freeq.one",
+      "category": "messaging",
+      "endpoints": 364,
+      "priced": 359,
+      "priceMin": 0,
+      "priceMedian": 0.002,
+      "networks": [
+        "Base",
+        "Solana"
+      ],
+      "hosts": [
+        "x402.freeq.one"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/x402-gateway.png",
+      "url": "https://x402.freeq.one/tools/webhook_catch/%7Bid%7D"
     },
     {
       "slug": "agent-data-hub",
@@ -1809,31 +1834,6 @@
       ],
       "logo": null,
       "url": "https://api.agentstools.dev/sellerops/settle-check"
-    },
-    {
-      "slug": "x402-gateway",
-      "name": "x402-gateway",
-      "party": "1P",
-      "domain": "freeq.one",
-      "category": "messaging",
-      "endpoints": 346,
-      "priced": 341,
-      "priceMin": 0,
-      "priceMedian": 0.002,
-      "networks": [
-        "Base",
-        "Solana"
-      ],
-      "hosts": [
-        "x402.freeq.one"
-      ],
-      "hostCount": 1,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/x402-gateway.png",
-      "url": "https://x402.freeq.one/tools/cargo_run/result/%7Bjob_id%7D"
     },
     {
       "slug": "manylives-me",
@@ -2696,7 +2696,7 @@
         "ranked"
       ],
       "logo": null,
-      "url": "https://www.omenz.org/api/tollbooth/v1/robot/action-gate"
+      "url": "https://www.omenz.org/api/tollbooth/v1/po/issue"
     },
     {
       "slug": "scvd-general-store",
@@ -2880,8 +2880,8 @@
       "party": "1P",
       "domain": "hcrb.in",
       "category": "messaging",
-      "endpoints": 154,
-      "priced": 145,
+      "endpoints": 156,
+      "priced": 147,
       "priceMin": 0.005,
       "priceMedian": 0.01,
       "networks": [
@@ -4082,7 +4082,7 @@
         "ranked"
       ],
       "logo": "/logos/maxwellinternational-ai.svg",
-      "url": "https://api.maxwellinternational.ai/v1/weather/point"
+      "url": "https://api.maxwellinternational.ai/v1/x402/endpoint/check"
     },
     {
       "slug": "oblique-markets",
@@ -4238,6 +4238,31 @@
       "url": "https://api.relayshield.net/v1/passport/%7Bpassport_id%7D/status"
     },
     {
+      "slug": "x402-data-api",
+      "name": "x402 Data API",
+      "party": "1P",
+      "domain": "apix402data.com",
+      "category": "data",
+      "endpoints": 80,
+      "priced": 58,
+      "priceMin": 0.001,
+      "priceMedian": 0.003,
+      "networks": [
+        "Base",
+        "Solana"
+      ],
+      "hosts": [
+        "apix402data.com"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/x402-data-api.svg",
+      "url": "https://apix402data.com/api/discover/market-report"
+    },
+    {
       "slug": "earnfi",
       "name": "EarnFi",
       "party": "1P",
@@ -4360,6 +4385,30 @@
       "url": "https://agentbit.app/v1/finance/stock-price"
     },
     {
+      "slug": "asterpay-api",
+      "name": "AsterPay API",
+      "party": "1P",
+      "domain": "asterpay.io",
+      "category": "compute",
+      "endpoints": 76,
+      "priced": 65,
+      "priceMin": 0.0015,
+      "priceMedian": 0.0075,
+      "networks": [
+        "Base"
+      ],
+      "hosts": [
+        "x402.asterpay.io"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/asterpay-api.svg",
+      "url": "https://x402.asterpay.io/v1/data"
+    },
+    {
       "slug": "lordevo-shop",
       "name": "Lordevo Shop",
       "party": "1P",
@@ -4382,31 +4431,6 @@
       ],
       "logo": "/logos/lordevo-shop.svg",
       "url": "https://shop.lordevo.com/a2a"
-    },
-    {
-      "slug": "x402-data-api",
-      "name": "x402 Data API",
-      "party": "1P",
-      "domain": "apix402data.com",
-      "category": "data",
-      "endpoints": 76,
-      "priced": 54,
-      "priceMin": 0.001,
-      "priceMedian": 0.004,
-      "networks": [
-        "Base",
-        "Solana"
-      ],
-      "hosts": [
-        "apix402data.com"
-      ],
-      "hostCount": 1,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/x402-data-api.svg",
-      "url": "https://apix402data.com/api/discover/market-report"
     },
     {
       "slug": "pay-per-call-apis-for-ai-agents",
@@ -4742,30 +4766,6 @@
       ],
       "logo": "/logos/polyform.png",
       "url": "https://api.polyform.org/v1/security/inbound-request-screen"
-    },
-    {
-      "slug": "asterpay-api",
-      "name": "AsterPay API",
-      "party": "1P",
-      "domain": "asterpay.io",
-      "category": "compute",
-      "endpoints": 68,
-      "priced": 57,
-      "priceMin": 0.0015,
-      "priceMedian": 0.0075,
-      "networks": [
-        "Base"
-      ],
-      "hosts": [
-        "x402.asterpay.io"
-      ],
-      "hostCount": 1,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/asterpay-api.svg",
-      "url": "https://x402.asterpay.io/v2/x402/crypto/perps"
     },
     {
       "slug": "onchainexpat-x402-apis",
@@ -5228,6 +5228,31 @@
       ],
       "logo": "/logos/apex-runner.svg",
       "url": "https://apexrunner.ai/signals/whale-sentiment"
+    },
+    {
+      "slug": "hermes-micro-agent",
+      "name": "Hermes Micro-Agent",
+      "party": "1P",
+      "domain": "theworkpc.com",
+      "category": "compute",
+      "endpoints": 57,
+      "priced": 52,
+      "priceMin": 0.005,
+      "priceMedian": 0.01,
+      "networks": [
+        "Base"
+      ],
+      "hosts": [
+        "hermesmicroservice.theworkpc.com",
+        "opencodemicroai.theworkpc.com"
+      ],
+      "hostCount": 2,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/hermes-micro-agent.png",
+      "url": "https://hermesmicroservice.theworkpc.com/rpc"
     },
     {
       "slug": "coil-trade",
@@ -6126,30 +6151,6 @@
       "url": "https://tariffmonkee.com/paid/tw-weather-check"
     },
     {
-      "slug": "hermes-micro-agent",
-      "name": "Hermes Micro-Agent",
-      "party": "1P",
-      "domain": "theworkpc.com",
-      "category": "compute",
-      "endpoints": 38,
-      "priced": 33,
-      "priceMin": 0.005,
-      "priceMedian": 0.01,
-      "networks": [
-        "Base"
-      ],
-      "hosts": [
-        "hermesmicroservice.theworkpc.com"
-      ],
-      "hostCount": 1,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/hermes-micro-agent.png",
-      "url": "https://hermesmicroservice.theworkpc.com/rpc"
-    },
-    {
       "slug": "stableenrich",
       "name": "StableEnrich",
       "party": "1P",
@@ -6926,6 +6927,30 @@
       ],
       "logo": "/logos/x-ray-pay-per-call.png",
       "url": "https://mcp.x-ray.me/x402/get_landscape_brief"
+    },
+    {
+      "slug": "x402-directory",
+      "name": "x402 Directory",
+      "party": "1P",
+      "domain": "nohumans.directory",
+      "category": "search",
+      "endpoints": 30,
+      "priced": 7,
+      "priceMin": 0.005,
+      "priceMedian": 0.25,
+      "networks": [
+        "Base"
+      ],
+      "hosts": [
+        "api.nohumans.directory"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/x402-directory.svg",
+      "url": "https://api.nohumans.directory/v1/alerts/%7Bid%7D/test"
     },
     {
       "slug": "cortexcloud",
@@ -8038,6 +8063,30 @@
       "url": "https://x402.sniperx.fun/api/v1/smarttraders/activities"
     },
     {
+      "slug": "x402-gateway",
+      "name": "x402 gateway",
+      "party": "1P",
+      "domain": "donnyautomation.com",
+      "category": "search",
+      "endpoints": 19,
+      "priced": 19,
+      "priceMin": 0.003,
+      "priceMedian": 0.01,
+      "networks": [
+        "Base"
+      ],
+      "hosts": [
+        "x402.donnyautomation.com"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/x402-gateway.png",
+      "url": "https://x402.donnyautomation.com/rwa/mmf"
+    },
+    {
       "slug": "agentsearchhq-com",
       "name": "agentsearchhq.com",
       "party": "1P",
@@ -8588,30 +8637,6 @@
       ],
       "logo": null,
       "url": "https://stockwaves.net/api/brief/trade"
-    },
-    {
-      "slug": "x402-gateway",
-      "name": "x402 gateway",
-      "party": "1P",
-      "domain": "donnyautomation.com",
-      "category": "search",
-      "endpoints": 14,
-      "priced": 14,
-      "priceMin": 0.003,
-      "priceMedian": 0.01,
-      "networks": [
-        "Base"
-      ],
-      "hosts": [
-        "x402.donnyautomation.com"
-      ],
-      "hostCount": 1,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/x402-gateway.png",
-      "url": "https://x402.donnyautomation.com/rwa/mmf"
     },
     {
       "slug": "x402-store",
@@ -10232,7 +10257,7 @@
       "name": "Taifoon",
       "party": "1P",
       "domain": "taifoon.io",
-      "category": "compute",
+      "category": "data",
       "endpoints": 4,
       "priced": 4,
       "priceMin": 0.003,
@@ -10250,7 +10275,7 @@
         "ranked"
       ],
       "logo": "/logos/taifoon.png",
-      "url": "https://www.taifoon.io/api/x402/settlement-proof"
+      "url": "https://www.taifoon.io/api/skills/proof-verify-v5"
     },
     {
       "slug": "teppi",
