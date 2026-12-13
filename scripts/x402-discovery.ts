@@ -106,7 +106,7 @@ const NETWORK_DISPLAY: Record<string, string> = {
   peaq: "Peaq",
 };
 
-function networkDisplay(raw?: string): string | null {
+export function networkDisplay(raw?: string): string | null {
   if (!raw) return null;
   const key = raw.toLowerCase();
   if (NETWORK_DISPLAY[key]) return NETWORK_DISPLAY[key];

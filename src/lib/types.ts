@@ -18,6 +18,7 @@ export type DirectorySource =
   | "x402scan"
   | "onyx-bazaar"
   | "agentic-market"
+  | "agent-tools"
   | "pay-sh"
   | "ampersend"
   | "visa-cli"
@@ -47,7 +48,8 @@ export type Endpoint = {
   // When the same URL appears in multiple directories the records are
   // merged and `source` holds every directory it was seen in.
   source: DirectorySource[];
-  source_url: string; // URL in the originating directory
+  source_url: string; // primary URL in the originating directory
+  source_urls?: Partial<Record<DirectorySource, string>>; // individual directory listing URLs
   last_seen: string; // ISO 8601
   // Upstream popularity signal (e.g. x402scan cumulative tool calls). Absent
   // when no source provides one. `popularity_metric` names what it counted;
@@ -161,6 +163,7 @@ export const DIRECTORY_SOURCES: DirectorySource[] = [
   "x402scan",
   "onyx-bazaar",
   "agentic-market",
+  "agent-tools",
   "pay-sh",
   "ampersend",
   "visa-cli",
@@ -181,6 +184,7 @@ export const DIRECTORY_META: Record<
     label: "Onyx Bazaar",
     home: "https://onyx-actions.onrender.com/bazaar",
   },
+  "agent-tools": { label: "agent-tools.cloud", home: "https://agent-tools.cloud" },
   "agentic-market": { label: "Agentic.Market", home: "https://agentic.market" },
   "pay-sh": { label: "Pay.sh", home: "https://pay.sh" },
   ampersend: { label: "Ampersend", home: "https://app.ampersend.ai/discover" },

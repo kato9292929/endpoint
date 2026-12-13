@@ -15,6 +15,11 @@ function priceLabel(e: Endpoint): string {
 export function EndpointRow({ endpoint: e }: { endpoint: Endpoint }) {
   const host = hostOf(e.url);
   const featured = isFeatured(e);
+  const sources = e.source.map((source) => ({
+    source,
+    label: DIRECTORY_META[source]?.label ?? source,
+    url: e.source_urls?.[source],
+  }));
 
   return (
     <div
@@ -39,6 +44,17 @@ export function EndpointRow({ endpoint: e }: { endpoint: Endpoint }) {
         >
           {host} ↗
         </a>
+        {sources.map(({ source, label, url }) => url && url !== e.source_url && (
+          <a
+            key={source}
+            href={url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="block truncate text-xs text-muted hover:underline md:hidden"
+          >
+            {label} ↗
+          </a>
+        ))}
       </div>
 
       {/* price — mobile right column */}
@@ -72,7 +88,16 @@ export function EndpointRow({ endpoint: e }: { endpoint: Endpoint }) {
       <div className="hidden min-w-0 items-baseline gap-2 text-[11px] text-muted md:flex">
         <span className="truncate">{e.networks.join(", ")}</span>
         <span className="ml-auto shrink-0">
-          {e.source.map((s) => DIRECTORY_META[s]?.label ?? s).join(", ")}
+          {sources.map(({ source, label, url }, index) => (
+            <span key={source}>
+              {index > 0 ? ", " : null}
+              {url ? (
+                <a href={url} target="_blank" rel="noopener noreferrer" className="hover:underline">
+                  {label}
+                </a>
+              ) : label}
+            </span>
+          ))}
         </span>
       </div>
     </div>

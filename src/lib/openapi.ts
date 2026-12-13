@@ -31,6 +31,12 @@ export function openapiSpec() {
         items: { type: "string", enum: DIRECTORY_SOURCES },
       },
       source_url: { type: "string", format: "uri" },
+      source_urls: {
+        type: "object",
+        propertyNames: { enum: DIRECTORY_SOURCES },
+        additionalProperties: { type: "string", format: "uri" },
+        description: "Individual listing URLs when provided by their directories.",
+      },
       last_seen: { type: "string", format: "date-time" },
     },
     required: [
