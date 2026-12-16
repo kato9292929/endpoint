@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <rect width="1024" height="1024" rx="224" fill="#06080F"/>
+  <g transform="translate(512 512) scale(1.32) translate(-512 -512)">
+    <path d="M 346 218 Q 512 194 678 218 Q 690 220 696 230 C 796 392 796 632 696 794 Q 690 804 678 806 Q 512 830 346 806 Q 334 804 328 794 C 228 632 228 392 328 230 Q 334 220 346 218 Z" fill="#2563EB"/>
+    <path d="M 216 314 Q 512 350 808 314 L 808 338 Q 512 374 216 338 Z" fill="#06080F"/>
+    <path d="M 216 686 Q 512 722 808 686 L 808 710 Q 512 746 216 710 Z" fill="#06080F"/>
+    <polygon points="382,460 428,460 502,529 428,598 382,598 452,529" fill="#FFFFFF"/>
+    <rect x="522" y="560" width="120" height="38" rx="7" fill="#FFFFFF"/>
+  </g>
+</svg>
