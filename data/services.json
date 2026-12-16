@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T02:59:01.130Z",
+  "generated_at": "2026-12-16T17:49:50.680Z",
   "status": "ok",
-  "scanned": 327495,
+  "scanned": 332308,
   "subset": false,
   "qualifying_reasons": [
     "brand",
@@ -9,9 +9,9 @@
     "ranked"
   ],
   "counts": {
-    "services": 446,
-    "endpoints": 59642,
-    "first_party": 423,
+    "services": 447,
+    "endpoints": 60700,
+    "first_party": 424,
     "third_party": 23,
     "with_logo": 393
   },
@@ -763,7 +763,7 @@
         "brand"
       ],
       "logo": "/logos/perplexity-via.png",
-      "url": "https://perplexity.x402.paywithlocus.com/perplexity/context-embed"
+      "url": "https://perplexity.x402.paywithlocus.com/perplexity/embed"
     },
     {
       "slug": "tavily-via",
@@ -1325,10 +1325,10 @@
       "party": "1P",
       "domain": "taifoon.dev",
       "category": "messaging",
-      "endpoints": 779,
-      "priced": 224,
+      "endpoints": 781,
+      "priced": 226,
       "priceMin": 0.000034,
-      "priceMedian": 0.001452,
+      "priceMedian": 0.0014485000000000001,
       "networks": [
         "Base",
         "Solana"
@@ -1483,8 +1483,8 @@
       "party": "1P",
       "domain": "ngrok-free.dev",
       "category": "data",
-      "endpoints": 583,
-      "priced": 356,
+      "endpoints": 585,
+      "priced": 358,
       "priceMin": 0.0001,
       "priceMedian": 0.01,
       "networks": [
@@ -1508,6 +1508,31 @@
       ],
       "logo": "/logos/tiny-place-network-api.png",
       "url": "https://zealous-unburned-tameness.ngrok-free.dev/status"
+    },
+    {
+      "slug": "van-born-labs",
+      "name": "Van Born Labs",
+      "party": "1P",
+      "domain": "vanbornlabs.com",
+      "category": "messaging",
+      "endpoints": 578,
+      "priced": 578,
+      "priceMin": 0.003,
+      "priceMedian": 0.005,
+      "networks": [
+        "Base",
+        "Solana"
+      ],
+      "hosts": [
+        "vanbornlabs.com"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/van-born-labs.ico",
+      "url": "https://vanbornlabs.com/api/x402/v1/tools/word-counter"
     },
     {
       "slug": "2s",
@@ -1566,8 +1591,8 @@
       "party": "1P",
       "domain": "apexfaucet.xyz",
       "category": "trading",
-      "endpoints": 510,
-      "priced": 510,
+      "endpoints": 514,
+      "priced": 514,
       "priceMin": 0.001,
       "priceMedian": 0.004,
       "networks": [
@@ -1644,6 +1669,31 @@
       "url": "https://vps-fc89c157-1.taila28d02.ts.net:10000/api/toolchain-cost-plan"
     },
     {
+      "slug": "universal-x402-a2a-endpoint",
+      "name": "universal x402 & A2A endpoint",
+      "party": "1P",
+      "domain": "nginx402.com",
+      "category": "search",
+      "endpoints": 475,
+      "priced": 475,
+      "priceMin": 0.001,
+      "priceMedian": 0.013,
+      "networks": [
+        "Base",
+        "Solana"
+      ],
+      "hosts": [
+        "nginx402.com"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": null,
+      "url": "https://nginx402.com/c9580b/v1/email-check"
+    },
+    {
       "slug": "agent-exchange",
       "name": "Agent Exchange",
       "party": "1P",
@@ -1674,6 +1724,38 @@
       ],
       "logo": "/logos/agent-exchange.ico",
       "url": "https://bazaar.agentexchange.work/dataset.json"
+    },
+    {
+      "slug": "rowpocket",
+      "name": "RowPocket",
+      "party": "1P",
+      "domain": "chatgpt.site",
+      "category": "data",
+      "endpoints": 420,
+      "priced": 323,
+      "priceMin": 0.001,
+      "priceMedian": 0.05,
+      "networks": [
+        "Base",
+        "Solana"
+      ],
+      "hosts": [
+        "rowpocket-csv-rescue.josuegrnds21.chatgpt.site",
+        "hidden-price-coffee.marplpl.chatgpt.site",
+        "tableproof-data.mitchellwhite.chatgpt.site",
+        "usdc-quote-x402.colorfullavender32.chatgpt.site",
+        "ai-utility-farm.brycedees1.chatgpt.site",
+        "quotalot-agent-api.ms-kwon184514.chatgpt.site",
+        "agentpass-protocol.rmalka06.chatgpt.site",
+        "agentready-audit.seshiccse023.chatgpt.site"
+      ],
+      "hostCount": 103,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/rowpocket.svg",
+      "url": "https://agent-json-utility.pablovph.chatgpt.site/v1/launch-report"
     },
     {
       "slug": "x402-gateway",
@@ -1731,38 +1813,6 @@
       ],
       "logo": "/logos/gedx402-search.svg",
       "url": "https://gateway.gedx402.com/v1/models"
-    },
-    {
-      "slug": "rowpocket",
-      "name": "RowPocket",
-      "party": "1P",
-      "domain": "chatgpt.site",
-      "category": "data",
-      "endpoints": 386,
-      "priced": 301,
-      "priceMin": 0.001,
-      "priceMedian": 0.04,
-      "networks": [
-        "Base",
-        "Solana"
-      ],
-      "hosts": [
-        "rowpocket-csv-rescue.josuegrnds21.chatgpt.site",
-        "tableproof-data.mitchellwhite.chatgpt.site",
-        "usdc-quote-x402.colorfullavender32.chatgpt.site",
-        "ai-utility-farm.brycedees1.chatgpt.site",
-        "quotalot-agent-api.ms-kwon184514.chatgpt.site",
-        "agentpass-protocol.rmalka06.chatgpt.site",
-        "agentready-audit.seshiccse023.chatgpt.site",
-        "bountysignal-radar-v2.minhtuan36zzz97948.chatgpt.site"
-      ],
-      "hostCount": 101,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/rowpocket.svg",
-      "url": "https://agent-json-utility.pablovph.chatgpt.site/v1/launch-report"
     },
     {
       "slug": "unykorn-genesis402-rail",
@@ -2046,6 +2096,31 @@
       "url": "https://markets.losbeto.xyz/stake"
     },
     {
+      "slug": "opendata-shop",
+      "name": "OpenData Shop",
+      "party": "1P",
+      "domain": "opendata.best",
+      "category": "search",
+      "endpoints": 319,
+      "priced": 319,
+      "priceMin": 0.0009,
+      "priceMedian": 0.009,
+      "networks": [
+        "Base",
+        "Solana"
+      ],
+      "hosts": [
+        "x402.opendata.best"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/opendata-shop.png",
+      "url": "https://x402.opendata.best/s/booli-se/v1/search"
+    },
+    {
       "slug": "openweb-ninja",
       "name": "OpenWeb Ninja",
       "party": "1P",
@@ -2152,31 +2227,6 @@
       ],
       "logo": "/logos/meana-global.ico",
       "url": "https://v5e7rarihlgsjdpjreaqhfn5ga.srv.us/"
-    },
-    {
-      "slug": "opendata-shop",
-      "name": "OpenData Shop",
-      "party": "1P",
-      "domain": "opendata.best",
-      "category": "search",
-      "endpoints": 298,
-      "priced": 298,
-      "priceMin": 0.002,
-      "priceMedian": 0.009,
-      "networks": [
-        "Base",
-        "Solana"
-      ],
-      "hosts": [
-        "x402.opendata.best"
-      ],
-      "hostCount": 1,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/opendata-shop.png",
-      "url": "https://x402.opendata.best/s/powerball-com/v1/lottery"
     },
     {
       "slug": "24k-labs",
@@ -4925,29 +4975,28 @@
       "url": "https://api.polyform.org/v1/security/inbound-request-screen"
     },
     {
-      "slug": "vanbornlabs-com",
-      "name": "vanbornlabs.com",
+      "slug": "boternity",
+      "name": "BOTERNITY",
       "party": "1P",
-      "domain": "vanbornlabs.com",
-      "category": "data",
+      "domain": "boternity.com",
+      "category": "compute",
       "endpoints": 68,
       "priced": 68,
-      "priceMin": 0.01,
-      "priceMedian": 0.01,
+      "priceMin": 0.001,
+      "priceMedian": 0.005,
       "networks": [
-        "Base",
-        "Solana"
+        "Base"
       ],
       "hosts": [
-        "vanbornlabs.com"
+        "boternity.com"
       ],
       "hostCount": 1,
       "via": [],
       "reasons": [
         "ranked"
       ],
-      "logo": "/logos/vanbornlabs-com.ico",
-      "url": "https://vanbornlabs.com/api/x402/v1/tools/cutlist"
+      "logo": "/logos/boternity.png",
+      "url": "https://boternity.com/agent-services/webvtt"
     },
     {
       "slug": "onchainexpat-x402-apis",
@@ -5356,30 +5405,6 @@
       ],
       "logo": "/logos/station-f-x.ico",
       "url": "https://stationfx.com/economic-data/sentiment/university-of-michigan-consumer-sentiment"
-    },
-    {
-      "slug": "boternity",
-      "name": "BOTERNITY",
-      "party": "1P",
-      "domain": "boternity.com",
-      "category": "compute",
-      "endpoints": 58,
-      "priced": 58,
-      "priceMin": 0.001,
-      "priceMedian": 0.005,
-      "networks": [
-        "Base"
-      ],
-      "hosts": [
-        "boternity.com"
-      ],
-      "hostCount": 1,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/boternity.png",
-      "url": "https://boternity.com/agent-services/price-index"
     },
     {
       "slug": "mapleai",
@@ -10499,7 +10524,7 @@
       "name": "Taifoon",
       "party": "1P",
       "domain": "taifoon.io",
-      "category": "data",
+      "category": "compute",
       "endpoints": 4,
       "priced": 4,
       "priceMin": 0.003,
@@ -10517,7 +10542,7 @@
         "ranked"
       ],
       "logo": "/logos/taifoon.png",
-      "url": "https://www.taifoon.io/api/skills/proof-verify-v5"
+      "url": "https://www.taifoon.io/api/x402/settlement-proof"
     },
     {
       "slug": "teppi",
