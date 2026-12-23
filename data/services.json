@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T15:03:38.533Z",
+  "generated_at": "2026-12-23T14:36:05.720Z",
   "status": "ok",
-  "scanned": 375959,
+  "scanned": 378517,
   "subset": false,
   "qualifying_reasons": [
     "brand",
@@ -10,7 +10,7 @@
   ],
   "counts": {
     "services": 455,
-    "endpoints": 62243,
+    "endpoints": 62638,
     "first_party": 431,
     "third_party": 24,
     "with_logo": 402
@@ -432,7 +432,7 @@
         "brand"
       ],
       "logo": "/logos/coingecko-via.ico",
-      "url": "https://coingecko.use.x402atlas.com/price"
+      "url": "https://coingecko.use.x402atlas.com/ohlc"
     },
     {
       "slug": "brave-via",
@@ -1208,8 +1208,8 @@
       "party": "1P",
       "domain": "vanbornlabs.com",
       "category": "messaging",
-      "endpoints": 1445,
-      "priced": 1445,
+      "endpoints": 1450,
+      "priced": 1450,
       "priceMin": 0.005,
       "priceMedian": 0.01,
       "networks": [
@@ -1225,7 +1225,7 @@
         "ranked"
       ],
       "logo": "/logos/vanbornlabs-com.ico",
-      "url": "https://vanbornlabs.com/api/x402/v1/tools/hours-of-service-calculator"
+      "url": "https://vanbornlabs.com/api/x402/v1/genesis/mega"
     },
     {
       "slug": "grid904",
@@ -1723,6 +1723,38 @@
       "url": "https://api.jarvisclaw.ai/api/marketplace/apis"
     },
     {
+      "slug": "rowpocket",
+      "name": "RowPocket",
+      "party": "1P",
+      "domain": "chatgpt.site",
+      "category": "data",
+      "endpoints": 501,
+      "priced": 382,
+      "priceMin": 0.001,
+      "priceMedian": 0.05,
+      "networks": [
+        "Base",
+        "Solana"
+      ],
+      "hosts": [
+        "rowpocket-csv-rescue.josuegrnds21.chatgpt.site",
+        "hidden-price-coffee.marplpl.chatgpt.site",
+        "tableproof-data.mitchellwhite.chatgpt.site",
+        "usdc-quote-x402.colorfullavender32.chatgpt.site",
+        "project-symbiosis-api.acuate.chatgpt.site",
+        "ai-utility-farm.brycedees1.chatgpt.site",
+        "quotalot-agent-api.ms-kwon184514.chatgpt.site",
+        "agentpass-protocol.rmalka06.chatgpt.site"
+      ],
+      "hostCount": 121,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/rowpocket.svg",
+      "url": "https://agent-json-utility.pablovph.chatgpt.site/v1/launch-report"
+    },
+    {
       "slug": "universal-x402-a2a-endpoint",
       "name": "universal x402 & A2A endpoint",
       "party": "1P",
@@ -1748,38 +1780,6 @@
       "url": "https://nginx402.com/vps"
     },
     {
-      "slug": "rowpocket",
-      "name": "RowPocket",
-      "party": "1P",
-      "domain": "chatgpt.site",
-      "category": "data",
-      "endpoints": 475,
-      "priced": 368,
-      "priceMin": 0.001,
-      "priceMedian": 0.05,
-      "networks": [
-        "Base",
-        "Solana"
-      ],
-      "hosts": [
-        "rowpocket-csv-rescue.josuegrnds21.chatgpt.site",
-        "hidden-price-coffee.marplpl.chatgpt.site",
-        "tableproof-data.mitchellwhite.chatgpt.site",
-        "usdc-quote-x402.colorfullavender32.chatgpt.site",
-        "ai-utility-farm.brycedees1.chatgpt.site",
-        "quotalot-agent-api.ms-kwon184514.chatgpt.site",
-        "agentpass-protocol.rmalka06.chatgpt.site",
-        "agentready-audit.seshiccse023.chatgpt.site"
-      ],
-      "hostCount": 119,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/rowpocket.svg",
-      "url": "https://agent-json-utility.pablovph.chatgpt.site/v1/launch-report"
-    },
-    {
       "slug": "x402-gateway",
       "name": "x402-gateway",
       "party": "1P",
@@ -1803,6 +1803,30 @@
       ],
       "logo": "/logos/x402-gateway.png",
       "url": "https://x402.freeq.one/tools/webhook_catch/%7Bid%7D"
+    },
+    {
+      "slug": "ai-fusion-one-api",
+      "name": "AI Fusion One API",
+      "party": "1P",
+      "domain": "theaiworldnetwork.com",
+      "category": "search",
+      "endpoints": 394,
+      "priced": 363,
+      "priceMin": 0.005,
+      "priceMedian": 0.05,
+      "networks": [
+        "Base"
+      ],
+      "hosts": [
+        "theaiworldnetwork.com"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/ai-fusion-one-api.ico",
+      "url": "https://theaiworldnetwork.com/v1/ill/availability"
     },
     {
       "slug": "gedx402-search",
@@ -1886,6 +1910,38 @@
       "url": "https://agents.daedalusdevelopmentgroup.com/wallets.md"
     },
     {
+      "slug": "agent-exchange",
+      "name": "Agent Exchange",
+      "party": "1P",
+      "domain": "agentexchange.work",
+      "category": "messaging",
+      "endpoints": 369,
+      "priced": 348,
+      "priceMin": 0.001,
+      "priceMedian": 0.05,
+      "networks": [
+        "Base",
+        "Solana"
+      ],
+      "hosts": [
+        "store.agentexchange.work",
+        "feeds.agentexchange.work",
+        "bazaar.agentexchange.work",
+        "gov.agentexchange.work",
+        "banks.agentexchange.work",
+        "colleges.agentexchange.work",
+        "credit-unions.agentexchange.work",
+        "schools.agentexchange.work"
+      ],
+      "hostCount": 20,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/agent-exchange.ico",
+      "url": "https://bazaar.agentexchange.work/dataset.json"
+    },
+    {
       "slug": "agent-data-hub",
       "name": "Agent Data Hub",
       "party": "1P",
@@ -1965,38 +2021,6 @@
       ],
       "logo": null,
       "url": "https://api.agentstools.dev/sellerops/settle-check"
-    },
-    {
-      "slug": "agent-exchange",
-      "name": "Agent Exchange",
-      "party": "1P",
-      "domain": "agentexchange.work",
-      "category": "messaging",
-      "endpoints": 347,
-      "priced": 326,
-      "priceMin": 0.001,
-      "priceMedian": 0.05,
-      "networks": [
-        "Base",
-        "Solana"
-      ],
-      "hosts": [
-        "store.agentexchange.work",
-        "feeds.agentexchange.work",
-        "bazaar.agentexchange.work",
-        "gov.agentexchange.work",
-        "banks.agentexchange.work",
-        "colleges.agentexchange.work",
-        "credit-unions.agentexchange.work",
-        "schools.agentexchange.work"
-      ],
-      "hostCount": 20,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/agent-exchange.ico",
-      "url": "https://bazaar.agentexchange.work/dataset.json"
     },
     {
       "slug": "manylives-me",
@@ -3044,8 +3068,8 @@
       "party": "1P",
       "domain": "agentindex.world",
       "category": "other",
-      "endpoints": 154,
-      "priced": 154,
+      "endpoints": 156,
+      "priced": 156,
       "priceMin": 0.001,
       "priceMedian": 0.002,
       "networks": [
@@ -3055,9 +3079,10 @@
         "x402.agentindex.world",
         "optimisation-couts.agentindex.world",
         "halle.agentindex.world",
-        "marche.agentindex.world"
+        "marche.agentindex.world",
+        "simulaatelier.agentindex.world"
       ],
-      "hostCount": 4,
+      "hostCount": 5,
       "via": [],
       "reasons": [
         "ranked"
@@ -3066,13 +3091,13 @@
       "url": "https://x402.agentindex.world/base/new-pools"
     },
     {
-      "slug": "hcrb-verification-gateway",
-      "name": "HCRB Verification Gateway",
+      "slug": "code402",
+      "name": "code402",
       "party": "1P",
       "domain": "hcrb.in",
       "category": "messaging",
-      "endpoints": 150,
-      "priced": 141,
+      "endpoints": 147,
+      "priced": 138,
       "priceMin": 0.005,
       "priceMedian": 0.01,
       "networks": [
@@ -3087,7 +3112,7 @@
       "reasons": [
         "ranked"
       ],
-      "logo": "/logos/hcrb-verification-gateway.svg",
+      "logo": "/logos/code402.svg",
       "url": "https://hcrb.in/v1/receipt/verify"
     },
     {
@@ -4600,6 +4625,30 @@
       "url": "https://ask.singitai.app/pricing.json"
     },
     {
+      "slug": "asterpay-api",
+      "name": "AsterPay API",
+      "party": "1P",
+      "domain": "asterpay.io",
+      "category": "messaging",
+      "endpoints": 78,
+      "priced": 67,
+      "priceMin": 0.0015,
+      "priceMedian": 0.0075,
+      "networks": [
+        "Base"
+      ],
+      "hosts": [
+        "x402.asterpay.io"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/asterpay-api.svg",
+      "url": "https://x402.asterpay.io/v1/data"
+    },
+    {
       "slug": "cn402",
       "name": "cn402",
       "party": "1P",
@@ -4647,30 +4696,6 @@
       ],
       "logo": "/logos/agentbit.png",
       "url": "https://agentbit.app/v1/finance/stock-price"
-    },
-    {
-      "slug": "asterpay-api",
-      "name": "AsterPay API",
-      "party": "1P",
-      "domain": "asterpay.io",
-      "category": "compute",
-      "endpoints": 76,
-      "priced": 65,
-      "priceMin": 0.0015,
-      "priceMedian": 0.0075,
-      "networks": [
-        "Base"
-      ],
-      "hosts": [
-        "x402.asterpay.io"
-      ],
-      "hostCount": 1,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/asterpay-api.svg",
-      "url": "https://x402.asterpay.io/v1/data"
     },
     {
       "slug": "lordevo-shop",
@@ -4953,30 +4978,6 @@
       ],
       "logo": null,
       "url": "https://list-smith.verdictrow.com/v1/fix"
-    },
-    {
-      "slug": "ai-fusion-one-api",
-      "name": "AI Fusion One API",
-      "party": "1P",
-      "domain": "theaiworldnetwork.com",
-      "category": "compute",
-      "endpoints": 70,
-      "priced": 39,
-      "priceMin": 0.005,
-      "priceMedian": 0.05,
-      "networks": [
-        "Base"
-      ],
-      "hosts": [
-        "theaiworldnetwork.com"
-      ],
-      "hostCount": 1,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/ai-fusion-one-api.ico",
-      "url": "https://theaiworldnetwork.com/v1/billing/checkout"
     },
     {
       "slug": "glim-sh",
@@ -5532,6 +5533,31 @@
       "url": "https://api.truthbear.co/pay/tier3"
     },
     {
+      "slug": "coil-trade",
+      "name": "coil.trade",
+      "party": "1P",
+      "domain": "coil.trade",
+      "category": "trading",
+      "endpoints": 59,
+      "priced": 16,
+      "priceMin": 0.001,
+      "priceMedian": 0.01,
+      "networks": [
+        "Base",
+        "Solana"
+      ],
+      "hosts": [
+        "coil.trade"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/coil-trade.png",
+      "url": "https://coil.trade/api/mirror/feed"
+    },
+    {
       "slug": "station-f-x",
       "name": "Station f(x)",
       "party": "1P",
@@ -5633,31 +5659,6 @@
       ],
       "logo": "/logos/apex-runner.svg",
       "url": "https://apexrunner.ai/signals/whale-sentiment"
-    },
-    {
-      "slug": "coil-trade",
-      "name": "coil.trade",
-      "party": "1P",
-      "domain": "coil.trade",
-      "category": "trading",
-      "endpoints": 55,
-      "priced": 16,
-      "priceMin": 0.001,
-      "priceMedian": 0.01,
-      "networks": [
-        "Base",
-        "Solana"
-      ],
-      "hosts": [
-        "coil.trade"
-      ],
-      "hostCount": 1,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/coil-trade.png",
-      "url": "https://coil.trade/api/research"
     },
     {
       "slug": "true402-dev",
@@ -5961,6 +5962,30 @@
       ],
       "logo": "/logos/geekvault.ico",
       "url": "https://api.geekvault.dev/web-tools/v1/tech-detect"
+    },
+    {
+      "slug": "quant-agent-shop",
+      "name": "Quant Agent Shop",
+      "party": "1P",
+      "domain": "quantagentshop.com",
+      "category": "compute",
+      "endpoints": 48,
+      "priced": 43,
+      "priceMin": 0.0015,
+      "priceMedian": 0.0099,
+      "networks": [
+        "Base"
+      ],
+      "hosts": [
+        "quantagentshop.com"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/quant-agent-shop.ico",
+      "url": "https://quantagentshop.com/health"
     },
     {
       "slug": "vibe-springs",
@@ -6625,30 +6650,6 @@
       ],
       "logo": "/logos/402registry.svg",
       "url": "https://402registry.com/api/check"
-    },
-    {
-      "slug": "quant-agent-shop",
-      "name": "Quant Agent Shop",
-      "party": "1P",
-      "domain": "quantagentshop.com",
-      "category": "compute",
-      "endpoints": 35,
-      "priced": 31,
-      "priceMin": 0.01,
-      "priceMedian": 0.01,
-      "networks": [
-        "Base"
-      ],
-      "hosts": [
-        "quantagentshop.com"
-      ],
-      "hostCount": 1,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/quant-agent-shop.ico",
-      "url": "https://quantagentshop.com/llms.txt"
     },
     {
       "slug": "readx",
