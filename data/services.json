@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T14:05:24.583Z",
+  "generated_at": "2026-12-28T17:26:36.236Z",
   "status": "ok",
-  "scanned": 390675,
+  "scanned": 393281,
   "subset": false,
   "qualifying_reasons": [
     "brand",
@@ -10,10 +10,10 @@
   ],
   "counts": {
     "services": 457,
-    "endpoints": 65953,
+    "endpoints": 66138,
     "first_party": 433,
     "third_party": 24,
-    "with_logo": 404
+    "with_logo": 403
   },
   "services": [
     {
@@ -432,7 +432,7 @@
         "brand"
       ],
       "logo": "/logos/coingecko-via.ico",
-      "url": "https://coingecko.use.x402atlas.com/price"
+      "url": "https://coingecko.use.x402atlas.com/trending"
     },
     {
       "slug": "brave-via",
@@ -1283,8 +1283,8 @@
       "party": "1P",
       "domain": "apexfaucet.xyz",
       "category": "compute",
-      "endpoints": 966,
-      "priced": 966,
+      "endpoints": 1011,
+      "priced": 1011,
       "priceMin": 0.001,
       "priceMedian": 0.002,
       "networks": [
@@ -1300,7 +1300,7 @@
         "ranked"
       ],
       "logo": "/logos/apex-faucet.ico",
-      "url": "https://apexfaucet.xyz/api/x402/arc-cost"
+      "url": "https://apexfaucet.xyz/api/x402/apex-verdict"
     },
     {
       "slug": "onchainpulse",
@@ -1429,8 +1429,8 @@
       "party": "1P",
       "domain": "taifoon.dev",
       "category": "messaging",
-      "endpoints": 786,
-      "priced": 231,
+      "endpoints": 789,
+      "priced": 234,
       "priceMin": 0.000034,
       "priceMedian": 0.001452,
       "networks": [
@@ -1503,7 +1503,7 @@
         "ranked"
       ],
       "logo": "/logos/agent402.svg",
-      "url": "https://agent402.tools/api/reputation/recheck"
+      "url": "https://agent402.tools/api/perp-dexs"
     },
     {
       "slug": "k-2so",
@@ -1535,8 +1535,8 @@
       "party": "1P",
       "domain": "sipiteno.com",
       "category": "messaging",
-      "endpoints": 685,
-      "priced": 684,
+      "endpoints": 686,
+      "priced": 685,
       "priceMin": 0.001,
       "priceMedian": 0.002,
       "networks": [
@@ -1644,8 +1644,8 @@
       "party": "1P",
       "domain": "chatgpt.site",
       "category": "data",
-      "endpoints": 572,
-      "priced": 438,
+      "endpoints": 589,
+      "priced": 455,
       "priceMin": 0.001,
       "priceMedian": 0.05,
       "networks": [
@@ -1660,9 +1660,9 @@
         "usdc-quote-x402.colorfullavender32.chatgpt.site",
         "project-symbiosis-api.acuate.chatgpt.site",
         "ai-utility-farm.brycedees1.chatgpt.site",
-        "quotalot-agent-api.ms-kwon184514.chatgpt.site"
+        "lastwin-replay.vocaotri789.chatgpt.site"
       ],
-      "hostCount": 130,
+      "hostCount": 135,
       "via": [],
       "reasons": [
         "ranked"
@@ -1727,8 +1727,8 @@
       "party": "1P",
       "domain": "ts.net",
       "category": "compute",
-      "endpoints": 535,
-      "priced": 499,
+      "endpoints": 536,
+      "priced": 500,
       "priceMin": 0.001,
       "priceMedian": 0.01,
       "networks": [
@@ -1745,7 +1745,7 @@
         "desktop-suts94d.tail0b188d.ts.net",
         "xxx-1.tail11d776.ts.net"
       ],
-      "hostCount": 56,
+      "hostCount": 57,
       "via": [],
       "reasons": [
         "ranked"
@@ -2021,7 +2021,7 @@
         "ranked"
       ],
       "logo": "/logos/hergert-synthora.svg",
-      "url": "https://api.hergertsynthora.com/v1/space-weather-risk"
+      "url": "https://api.hergertsynthora.com/v1/x402-preflight"
     },
     {
       "slug": "agent-data-hub",
@@ -2073,6 +2073,38 @@
       "url": "https://api.agentstools.dev/sellerops/settle-check"
     },
     {
+      "slug": "data-bot-ai-agent",
+      "name": "DATA BOT AI AGENT",
+      "party": "1P",
+      "domain": "my.id",
+      "category": "messaging",
+      "endpoints": 349,
+      "priced": 329,
+      "priceMin": 0.001,
+      "priceMedian": 0.003,
+      "networks": [
+        "Base",
+        "Solana"
+      ],
+      "hosts": [
+        "data-bot.my.id",
+        "bungsu.ggez.my.id",
+        "toolsagenticai.my.id",
+        "x402.outsys.my.id",
+        "x402.ggez.my.id",
+        "pay.kenwardai.my.id",
+        "api.palajayatech.my.id",
+        "9eouter-0f49c8.abyte.my.id"
+      ],
+      "hostCount": 15,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/data-bot-ai-agent.svg",
+      "url": "https://x402.ggez.my.id/"
+    },
+    {
       "slug": "manylives-me",
       "name": "manylives.me",
       "party": "1P",
@@ -2097,38 +2129,6 @@
       ],
       "logo": "/logos/manylives-me.png",
       "url": "https://manylives.me/a2a"
-    },
-    {
-      "slug": "data-bot-ai-agent",
-      "name": "DATA BOT AI AGENT",
-      "party": "1P",
-      "domain": "my.id",
-      "category": "messaging",
-      "endpoints": 342,
-      "priced": 323,
-      "priceMin": 0.001,
-      "priceMedian": 0.003,
-      "networks": [
-        "Base",
-        "Solana"
-      ],
-      "hosts": [
-        "data-bot.my.id",
-        "bungsu.ggez.my.id",
-        "toolsagenticai.my.id",
-        "x402.outsys.my.id",
-        "x402.ggez.my.id",
-        "pay.kenwardai.my.id",
-        "9eouter-0f49c8.abyte.my.id",
-        "textdock.ggez.my.id"
-      ],
-      "hostCount": 15,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/data-bot-ai-agent.svg",
-      "url": "https://x402.ggez.my.id/"
     },
     {
       "slug": "x402-receive",
@@ -2491,8 +2491,8 @@
       "party": "1P",
       "domain": "vextorium.com",
       "category": "data",
-      "endpoints": 244,
-      "priced": 244,
+      "endpoints": 246,
+      "priced": 246,
       "priceMin": 0.001,
       "priceMedian": 0.004,
       "networks": [
@@ -2508,7 +2508,7 @@
         "ranked"
       ],
       "logo": "/logos/vextorium.svg",
-      "url": "https://api.vextorium.com/v1/g7-policy-rates"
+      "url": "https://api.vextorium.com/v1/chat/completions"
     },
     {
       "slug": "x402-bazaar",
@@ -2541,8 +2541,8 @@
       "party": "1P",
       "domain": "zrok.io",
       "category": "data",
-      "endpoints": 232,
-      "priced": 200,
+      "endpoints": 236,
+      "priced": 203,
       "priceMin": 0,
       "priceMedian": 0.005,
       "networks": [
@@ -2559,13 +2559,13 @@
         "agentb-x402.shares.zrok.io",
         "x7njc8i90pti.shares.zrok.io"
       ],
-      "hostCount": 16,
+      "hostCount": 17,
       "via": [],
       "reasons": [
         "ranked"
       ],
       "logo": "/logos/zrok.png",
-      "url": "https://flapjaxcheck.shares.zrok.io/cluster"
+      "url": "https://agentwork.shares.zrok.io/sample"
     },
     {
       "slug": "locus",
@@ -3406,8 +3406,8 @@
       "party": "1P",
       "domain": "nexsusa.com",
       "category": "messaging",
-      "endpoints": 126,
-      "priced": 97,
+      "endpoints": 127,
+      "priced": 98,
       "priceMin": 0.001,
       "priceMedian": 0.05,
       "networks": [
@@ -3422,7 +3422,7 @@
         "ranked"
       ],
       "logo": "/logos/nexus-m2m-api-marketplace.svg",
-      "url": "https://api.nexsusa.com/api/uptime-monitor"
+      "url": "https://api.nexsusa.com/api/spec-verify"
     },
     {
       "slug": "iafri-x402-api-suite",
@@ -3710,6 +3710,33 @@
       ],
       "logo": "/logos/bittuitive-api.ico",
       "url": "https://api.bittuitive.ai/api/v1/data/stocks_pro"
+    },
+    {
+      "slug": "1x402",
+      "name": "1x402",
+      "party": "1P",
+      "domain": "1x402.sh",
+      "category": "messaging",
+      "endpoints": 114,
+      "priced": 114,
+      "priceMin": 0.005,
+      "priceMedian": 0.005,
+      "networks": [
+        "Base",
+        "Solana"
+      ],
+      "hosts": [
+        "1x402.sh",
+        "readx.1x402.sh",
+        "x.1x402.sh"
+      ],
+      "hostCount": 3,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/1x402.svg",
+      "url": "https://1x402.sh/api/reddit/ads/political"
     },
     {
       "slug": "tradepilotusa",
@@ -4382,6 +4409,30 @@
       ],
       "logo": "/logos/api-acre.ico",
       "url": "https://apiacre.com/llms.txt"
+    },
+    {
+      "slug": "company-intelligence",
+      "name": "Company Intelligence",
+      "party": "1P",
+      "domain": "lansary.com",
+      "category": "search",
+      "endpoints": 85,
+      "priced": 60,
+      "priceMin": 0.002,
+      "priceMedian": 0.005,
+      "networks": [
+        "Base"
+      ],
+      "hosts": [
+        "mcp.lansary.com"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/company-intelligence.png",
+      "url": "https://mcp.lansary.com/agent/v1/assurance/status-check"
     },
     {
       "slug": "boternity",
@@ -5299,30 +5350,6 @@
       "url": "https://next.moonbeam.network/api/acp/x402/seller/x402-botsmith-dev/call/x-trends"
     },
     {
-      "slug": "company-intelligence",
-      "name": "Company Intelligence",
-      "party": "1P",
-      "domain": "lansary.com",
-      "category": "search",
-      "endpoints": 65,
-      "priced": 65,
-      "priceMin": 0.002,
-      "priceMedian": 0.015,
-      "networks": [
-        "Base"
-      ],
-      "hosts": [
-        "mcp.lansary.com"
-      ],
-      "hostCount": 1,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/company-intelligence.png",
-      "url": "https://mcp.lansary.com/agent/v1/financials/health"
-    },
-    {
       "slug": "v3",
       "name": "V3",
       "party": "1P",
@@ -6090,6 +6117,38 @@
       "url": "https://racing-gust-ir4bfxs.tmp.now/v1/jp/thumb-644x910"
     },
     {
+      "slug": "replit-app",
+      "name": "replit.app",
+      "party": "1P",
+      "domain": "replit.app",
+      "category": "compute",
+      "endpoints": 45,
+      "priced": 28,
+      "priceMin": 0.003,
+      "priceMedian": 0.01,
+      "networks": [
+        "Base",
+        "Solana"
+      ],
+      "hosts": [
+        "marvelous-turbo-tabs.replit.app",
+        "pricing-state-api.replit.app",
+        "changelog-state-api.replit.app",
+        "status-state-api.replit.app",
+        "agent-offers-api-replitzip.replit.app",
+        "originalcontentverifyapi.replit.app",
+        "compute-state-api.replit.app",
+        "venzia-complet-ezip.replit.app"
+      ],
+      "hostCount": 8,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": null,
+      "url": "https://changelog-state-api.replit.app/api/site/changelog/%7Bslug%7D"
+    },
+    {
       "slug": "stabletravel",
       "name": "StableTravel",
       "party": "1P",
@@ -6486,32 +6545,6 @@
       "url": "https://globalapi.dev/fr/company/%7Bsiren%7D"
     },
     {
-      "slug": "readx",
-      "name": "ReadX",
-      "party": "1P",
-      "domain": "1x402.sh",
-      "category": "messaging",
-      "endpoints": 40,
-      "priced": 40,
-      "priceMin": 0.05,
-      "priceMedian": 0.05,
-      "networks": [
-        "Base",
-        "Solana"
-      ],
-      "hosts": [
-        "readx.1x402.sh",
-        "x.1x402.sh"
-      ],
-      "hostCount": 2,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/readx.svg",
-      "url": "https://readx.1x402.sh/api/articles/%7Bid%7D"
-    },
-    {
       "slug": "web-search-data-api",
       "name": "Web Search & Data API",
       "party": "1P",
@@ -6704,38 +6737,6 @@
       ],
       "logo": "/logos/402registry.svg",
       "url": "https://402registry.com/api/check"
-    },
-    {
-      "slug": "pricing-state-api",
-      "name": "Pricing State API",
-      "party": "1P",
-      "domain": "replit.app",
-      "category": "data",
-      "endpoints": 35,
-      "priced": 18,
-      "priceMin": 0.003,
-      "priceMedian": 0.01,
-      "networks": [
-        "Base",
-        "Solana"
-      ],
-      "hosts": [
-        "pricing-state-api.replit.app",
-        "changelog-state-api.replit.app",
-        "status-state-api.replit.app",
-        "agent-offers-api-replitzip.replit.app",
-        "originalcontentverifyapi.replit.app",
-        "marvelous-turbo-tabs.replit.app",
-        "compute-state-api.replit.app",
-        "venzia-complet-ezip.replit.app"
-      ],
-      "hostCount": 8,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/pricing-state-api.svg",
-      "url": "https://marvelous-turbo-tabs.replit.app/v1/base/token-verdict"
     },
     {
       "slug": "readx",
