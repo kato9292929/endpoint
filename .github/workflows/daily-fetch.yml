@@ -72,12 +72,8 @@ jobs:
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
-      # EVERYTHING the public API serves is frozen at build time: the catalog
-      # is an `import` of data/endpoints.json, and data/stats/*.json ships as
-      # traced files inside the serverless function, whose filesystem is
-      # immutable. `export const dynamic = "force-dynamic"` stops the RESPONSE
-      # being cached; it does not re-read either from disk. So a commit here
-      # changes nothing the public sees until a new deployment is promoted.
+      # The search and listing APIs use data/endpoints.json from the deployed
+      # build. A new catalog commit needs a promoted deployment to reach them.
       - name: Trigger Vercel deploy
         if: steps.commit.outputs.changed == 'true'
         env:
@@ -98,36 +94,44 @@ jobs:
             exit 1
           fi
 
-      # Between 2026-09-30 and 2026-10-07 the catalog grew 118,470 -> 131,675
-      # and every one of those runs passed, because a green run only ever
-      # proved the COMMIT landed. Nothing checked the thing users actually
-      # read. Ask production for its own number and compare.
-      #
-      # A deploy takes minutes, so poll rather than check once. Set
-      # PUBLIC_SITE_URL as a repository variable to point this elsewhere.
+      # /api/endpoints reports the timestamp of the catalog that also backs
+      # search. /api/stats can fetch newer totals directly from the repository.
+      # Filter to the operator's entries to keep each verification response small.
       - name: Verify production serves the new catalog
         if: steps.commit.outputs.changed == 'true'
         env:
-          SITE: ${{ vars.PUBLIC_SITE_URL || 'https://x402endpoint.com' }}
+          SITE: ${{ vars.PUBLIC_SITE_URL || 'https://endpoint.x402jp.com' }}
         run: |
-          expected=$(node -e 'process.stdout.write(String(require("./data/endpoints.json").full_count))')
-          echo "Committed full_count: $expected"
-          echo "Polling $SITE/api/stats for up to 15 minutes…"
+          expected=$(node -p '
+            const timestamp = require("./data/endpoints.json").generated_at;
+            if (typeof timestamp !== "string") throw new Error("Missing catalog generated_at");
+            new Date(timestamp).toISOString();
+          ')
+          endpoint="${SITE%/}/api/endpoints"
+          echo "Committed catalog generated_at: $expected"
+          echo "Polling $endpoint for up to 30 attempts…"
           served=""
           for i in $(seq 1 30); do
-            body=$(curl -fsS -m 30 "$SITE/api/stats" 2>/dev/null || true)
+            body=$(curl -fsS -m 30 --get "$endpoint" \
+              --data-urlencode 'source=x402-inc' \
+              --data-urlencode "catalog_verify=$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT-$i" \
+              2>/dev/null || true)
+            served=""
             if [ -n "$body" ]; then
-              served=$(printf '%s' "$body" | node -e '
-                let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{
-                  try { process.stdout.write(String(JSON.parse(s).total)); }
-                  catch { process.stdout.write(""); }
-                });' || true)
-              echo "  attempt $i: total=${served:-<unparseable>}"
-              [ "$served" = "$expected" ] && break
+              served=$(printf '%s' "$body" | node -p '
+                const response = require("node:fs").readFileSync(0, "utf8");
+                const timestamp = JSON.parse(response).generated_at;
+                if (typeof timestamp !== "string") throw new Error("Missing catalog generated_at");
+                new Date(timestamp).toISOString();
+              ' 2>/dev/null || true)
+              echo "  attempt $i: generated_at=${served:-<unparseable>}"
+              if [[ "$served" == "$expected" || "$served" > "$expected" ]]; then
+                break
+              fi
             else
               echo "  attempt $i: no response"
             fi
-            sleep 30
+            if [ "$i" -lt 30 ]; then sleep 30; fi
           done
           {
             echo "### Production check"
@@ -135,19 +139,15 @@ jobs:
             echo "| | value |"
             echo "| --- | --- |"
             echo "| site | \`$SITE\` |"
-            echo "| committed \`full_count\` | $expected |"
-            echo "| served \`total\` | ${served:-(none)} |"
+            echo "| committed catalog \`generated_at\` | $expected |"
+            echo "| bundled catalog \`generated_at\` | ${served:-(none)} |"
           } >> "$GITHUB_STEP_SUMMARY"
-          if [ "$served" != "$expected" ]; then
-            echo "::error::Production still serves total=${served:-<none>} but \
-          the committed catalog holds $expected. The data is correct in git and \
-          stale on the site, so the gap is the deployment, not the fetch. Check \
-          which deployment $SITE is aliased to, and set VERCEL_DEPLOY_HOOK if \
-          Vercel's Git integration is not building these commits."
+          if [[ "$served" < "$expected" ]]; then
+            echo "::error::Production did not confirm catalog $expected or newer. Last bundled generated_at: ${served:-<none>}. Check the production deployment and deploy hook."
             exit 1
           fi
-          echo "Production serves $served — matches the commit."
+          echo "Production serves catalog $served."
 
       - name: Report failure
         if: failure()
-        run: echo "::error::Daily fetch/snapshot job failed — catalog or stats snapshot was not updated."
+        run: echo "::error::Daily catalog job failed. See the failed step for details."
