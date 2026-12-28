@@ -343,6 +343,10 @@ maps a directory's listings into the unified shape. When implementing:
 - For directories that can't be fetched automatically, maintaining a manual
   JSON is an acceptable fallback.
 
+## Agent Tools directory
+
+The Agent Tools fetcher reads the public x402 export using keyset pagination. Every imported record links back to its listing at [agent-tools.cloud](https://agent-tools.cloud). The fetcher pauses between pages and leaves unsupported or variable prices unspecified. Imported records describe directory listings. A buyer should verify live payment terms against the endpoint.
+
 ## x402 Inc. endpoints (seed source)
 
 This catalog is built by [x402 Inc.](https://x402jp.com), which also ships its
