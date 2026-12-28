@@ -6,14 +6,14 @@
  *   list_endpoints, search_endpoints, get_endpoint, get_stats
  *
  * Configure the catalog base URL with X402_ENDPOINT_API_BASE
- * (defaults to https://x402endpoint.com).
+ * (defaults to https://endpoint.x402jp.com).
  */
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { z } from "zod";
 
 const API_BASE = (
-  process.env.X402_ENDPOINT_API_BASE ?? "https://x402endpoint.com"
+  process.env.X402_ENDPOINT_API_BASE ?? "https://endpoint.x402jp.com"
 ).replace(/\/$/, "");
 
 async function api(path: string): Promise<unknown> {

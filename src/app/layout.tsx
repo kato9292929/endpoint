@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "x402 Endpoint — 6 directories. 1 catalog.",
   description:
     "A cross-directory unified catalog of x402 ecosystem endpoints. Aggregates x402scan, Agentic.Market, Pay.sh, Ampersend, Visa CLI Merchant Registry, and Circle Agent Marketplace.",
-  metadataBase: new URL("https://x402endpoint.com"),
+  metadataBase: new URL("https://endpoint.x402jp.com"),
   openGraph: {
     title: "x402 Endpoint",
     description: "6 directories. 1 catalog.",

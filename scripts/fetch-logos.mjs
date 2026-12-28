@@ -61,7 +61,7 @@ async function get(url, { asText = false } = {}) {
         // A plain, honest client name. Never the user's email: a site asking
         // automated clients for a contact address is not a reason to hand one
         // over.
-        "User-Agent": "x402-endpoint-logo-fetcher/1.0 (+https://x402endpoint.com)",
+        "User-Agent": "x402-endpoint-logo-fetcher/1.0 (+https://endpoint.x402jp.com)",
         Accept: asText ? "text/html,*/*" : "image/*,*/*",
       },
     });
