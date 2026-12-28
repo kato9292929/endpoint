@@ -19,7 +19,7 @@ which checks the seller before paying and confirms the payment on chain.
 
 It is backed by the public catalog API (no key required). Point it at a
 different deployment with `X402_ENDPOINT_API_BASE` (default
-`https://x402endpoint.com`).
+`https://endpoint.x402jp.com`).
 
 ## Install / run
 
@@ -44,7 +44,7 @@ Add to `claude_desktop_config.json` (Claude Desktop) or `~/.cursor/mcp.json`
     "x402-endpoint": {
       "command": "npx",
       "args": ["-y", "x402-endpoint-mcp"],
-      "env": { "X402_ENDPOINT_API_BASE": "https://x402endpoint.com" }
+      "env": { "X402_ENDPOINT_API_BASE": "https://endpoint.x402jp.com" }
     }
   }
 }
@@ -60,7 +60,7 @@ claude mcp add x402-endpoint -- npx -y x402-endpoint-mcp
 
 Any client that speaks MCP over stdio can launch `npx -y x402-endpoint-mcp`.
 For HTTP-only clients, call the REST API directly — see
-`https://x402endpoint.com/api/openapi.json`.
+`https://endpoint.x402jp.com/api/openapi.json`.
 
 ## Example prompts
 

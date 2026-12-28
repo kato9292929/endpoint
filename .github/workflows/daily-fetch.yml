@@ -108,7 +108,7 @@ jobs:
       - name: Verify production serves the new catalog
         if: steps.commit.outputs.changed == 'true'
         env:
-          SITE: ${{ vars.PUBLIC_SITE_URL || 'https://x402endpoint.com' }}
+          SITE: ${{ vars.PUBLIC_SITE_URL || 'https://endpoint.x402jp.com' }}
         run: |
           expected=$(node -e 'process.stdout.write(String(require("./data/endpoints.json").full_count))')
           echo "Committed full_count: $expected"
