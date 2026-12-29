@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T17:26:36.236Z",
+  "generated_at": "2026-12-29T16:05:57.112Z",
   "status": "ok",
-  "scanned": 393281,
+  "scanned": 395578,
   "subset": false,
   "qualifying_reasons": [
     "brand",
@@ -10,7 +10,7 @@
   ],
   "counts": {
     "services": 457,
-    "endpoints": 66138,
+    "endpoints": 66223,
     "first_party": 433,
     "third_party": 24,
     "with_logo": 403
@@ -432,7 +432,7 @@
         "brand"
       ],
       "logo": "/logos/coingecko-via.ico",
-      "url": "https://coingecko.use.x402atlas.com/trending"
+      "url": "https://coingecko.use.x402atlas.com/ohlc"
     },
     {
       "slug": "brave-via",
@@ -763,7 +763,7 @@
         "brand"
       ],
       "logo": "/logos/perplexity-via.png",
-      "url": "https://perplexity.x402.paywithlocus.com/perplexity/embed"
+      "url": "https://perplexity.x402.paywithlocus.com/perplexity/context-embed"
     },
     {
       "slug": "tavily-via",
@@ -789,7 +789,7 @@
         "brand"
       ],
       "logo": "/logos/tavily-via.ico",
-      "url": "https://tavily.x402.paywithlocus.com/tavily/map"
+      "url": "https://tavily.x402.paywithlocus.com/tavily/crawl"
     },
     {
       "slug": "alchemy-via",
@@ -891,6 +891,31 @@
       "url": "https://api.firecrawl.dev/v2/x402/search"
     },
     {
+      "slug": "pyth-via",
+      "name": "Pyth",
+      "party": "3P",
+      "domain": null,
+      "category": "compute",
+      "endpoints": 2,
+      "priced": 2,
+      "priceMin": 10,
+      "priceMedian": 10,
+      "networks": [
+        "Base"
+      ],
+      "hosts": [
+        "codecheck-python.market.near.ai",
+        "python-cleanup-finder.market.near.ai"
+      ],
+      "hostCount": 2,
+      "via": [],
+      "reasons": [
+        "brand"
+      ],
+      "logo": "/logos/pyth-via.png",
+      "url": "https://codecheck-python.market.near.ai/a2a/v1"
+    },
+    {
       "slug": "birdeye",
       "name": "Birdeye",
       "party": "1P",
@@ -965,30 +990,6 @@
       ],
       "logo": "/logos/elevenlabs-via.ico",
       "url": "https://elevenlabs.x402.paywithlocus.com/elevenlabs/tts"
-    },
-    {
-      "slug": "pyth-via",
-      "name": "Pyth",
-      "party": "3P",
-      "domain": null,
-      "category": "search",
-      "endpoints": 1,
-      "priced": 1,
-      "priceMin": 10,
-      "priceMedian": 10,
-      "networks": [
-        "Base"
-      ],
-      "hosts": [
-        "python-cleanup-finder.market.near.ai"
-      ],
-      "hostCount": 1,
-      "via": [],
-      "reasons": [
-        "brand"
-      ],
-      "logo": "/logos/pyth-via.png",
-      "url": "https://python-cleanup-finder.market.near.ai/a2a/v1"
     },
     {
       "slug": "tavily",
@@ -1283,8 +1284,8 @@
       "party": "1P",
       "domain": "apexfaucet.xyz",
       "category": "compute",
-      "endpoints": 1011,
-      "priced": 1011,
+      "endpoints": 1014,
+      "priced": 1014,
       "priceMin": 0.001,
       "priceMedian": 0.002,
       "networks": [
@@ -1300,7 +1301,7 @@
         "ranked"
       ],
       "logo": "/logos/apex-faucet.ico",
-      "url": "https://apexfaucet.xyz/api/x402/apex-verdict"
+      "url": "https://apexfaucet.xyz/api/x402/arc-trades"
     },
     {
       "slug": "onchainpulse",
@@ -1503,7 +1504,7 @@
         "ranked"
       ],
       "logo": "/logos/agent402.svg",
-      "url": "https://agent402.tools/api/perp-dexs"
+      "url": "https://agent402.tools/api/reputation/recheck"
     },
     {
       "slug": "k-2so",
@@ -1615,6 +1616,38 @@
       "url": "https://zealous-unburned-tameness.ngrok-free.dev/status"
     },
     {
+      "slug": "chatgpt-site",
+      "name": "chatgpt.site",
+      "party": "1P",
+      "domain": "chatgpt.site",
+      "category": "data",
+      "endpoints": 604,
+      "priced": 462,
+      "priceMin": 0.001,
+      "priceMedian": 0.05,
+      "networks": [
+        "Base",
+        "Solana"
+      ],
+      "hosts": [
+        "ruzicka-supplier-search.spryaspen39.chatgpt.site",
+        "rowpocket-csv-rescue.josuegrnds21.chatgpt.site",
+        "hidden-price-coffee.marplpl.chatgpt.site",
+        "tableproof-data.mitchellwhite.chatgpt.site",
+        "usdc-quote-x402.colorfullavender32.chatgpt.site",
+        "project-symbiosis-api.acuate.chatgpt.site",
+        "korea-factory-gateway.swoonyarbor2048.chatgpt.site",
+        "ai-utility-farm.brycedees1.chatgpt.site"
+      ],
+      "hostCount": 136,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/chatgpt-site.svg",
+      "url": "https://agent-json-utility.pablovph.chatgpt.site/v1/launch-report"
+    },
+    {
       "slug": "magentlab-com",
       "name": "magentlab.com",
       "party": "1P",
@@ -1637,38 +1670,6 @@
       ],
       "logo": "/logos/magentlab-com.svg",
       "url": "https://api.magentlab.com/api/calc/hfa-icos-vegf"
-    },
-    {
-      "slug": "chatgpt-site",
-      "name": "chatgpt.site",
-      "party": "1P",
-      "domain": "chatgpt.site",
-      "category": "data",
-      "endpoints": 589,
-      "priced": 455,
-      "priceMin": 0.001,
-      "priceMedian": 0.05,
-      "networks": [
-        "Base",
-        "Solana"
-      ],
-      "hosts": [
-        "ruzicka-supplier-search.spryaspen39.chatgpt.site",
-        "rowpocket-csv-rescue.josuegrnds21.chatgpt.site",
-        "hidden-price-coffee.marplpl.chatgpt.site",
-        "tableproof-data.mitchellwhite.chatgpt.site",
-        "usdc-quote-x402.colorfullavender32.chatgpt.site",
-        "project-symbiosis-api.acuate.chatgpt.site",
-        "ai-utility-farm.brycedees1.chatgpt.site",
-        "lastwin-replay.vocaotri789.chatgpt.site"
-      ],
-      "hostCount": 135,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/chatgpt-site.svg",
-      "url": "https://agent-json-utility.pablovph.chatgpt.site/v1/launch-report"
     },
     {
       "slug": "2s",
@@ -1727,8 +1728,8 @@
       "party": "1P",
       "domain": "ts.net",
       "category": "compute",
-      "endpoints": 536,
-      "priced": 500,
+      "endpoints": 541,
+      "priced": 505,
       "priceMin": 0.001,
       "priceMedian": 0.01,
       "networks": [
@@ -2021,7 +2022,7 @@
         "ranked"
       ],
       "logo": "/logos/hergert-synthora.svg",
-      "url": "https://api.hergertsynthora.com/v1/x402-preflight"
+      "url": "https://api.hergertsynthora.com/v1/volume-anomaly"
     },
     {
       "slug": "agent-data-hub",
@@ -2049,37 +2050,13 @@
       "url": "https://coinsbridge.online/v1/util/json-to-xml"
     },
     {
-      "slug": "x402-web-tools",
-      "name": "x402 web tools",
-      "party": "1P",
-      "domain": "agentstools.dev",
-      "category": "search",
-      "endpoints": 355,
-      "priced": 355,
-      "priceMin": 0.001,
-      "priceMedian": 0.01,
-      "networks": [
-        "Base"
-      ],
-      "hosts": [
-        "api.agentstools.dev"
-      ],
-      "hostCount": 1,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": null,
-      "url": "https://api.agentstools.dev/sellerops/settle-check"
-    },
-    {
       "slug": "data-bot-ai-agent",
       "name": "DATA BOT AI AGENT",
       "party": "1P",
       "domain": "my.id",
       "category": "messaging",
-      "endpoints": 349,
-      "priced": 329,
+      "endpoints": 355,
+      "priced": 335,
       "priceMin": 0.001,
       "priceMedian": 0.003,
       "networks": [
@@ -2103,6 +2080,30 @@
       ],
       "logo": "/logos/data-bot-ai-agent.svg",
       "url": "https://x402.ggez.my.id/"
+    },
+    {
+      "slug": "x402-web-tools",
+      "name": "x402 web tools",
+      "party": "1P",
+      "domain": "agentstools.dev",
+      "category": "search",
+      "endpoints": 355,
+      "priced": 355,
+      "priceMin": 0.001,
+      "priceMedian": 0.01,
+      "networks": [
+        "Base"
+      ],
+      "hosts": [
+        "api.agentstools.dev"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": null,
+      "url": "https://api.agentstools.dev/sellerops/settle-check"
     },
     {
       "slug": "manylives-me",
@@ -2255,6 +2256,38 @@
       "url": "https://x402.apidirect.io/v1/youtube/video"
     },
     {
+      "slug": "meana-global",
+      "name": "Meana Global",
+      "party": "1P",
+      "domain": "srv.us",
+      "category": "messaging",
+      "endpoints": 311,
+      "priced": 274,
+      "priceMin": 0,
+      "priceMedian": 0.01,
+      "networks": [
+        "Base",
+        "Solana"
+      ],
+      "hosts": [
+        "kb35w6gfexvf3opuzitq6cqdmm.srv.us",
+        "g5joilnmeep4ntz3nwezxt5dmu.srv.us",
+        "eueptuys6mlvzykd4egohsivnm.srv.us",
+        "pl345ggl4zodwapsakrhzck2ra.srv.us",
+        "gkyf2bs3b4p35hwwg5zzsnejeu.srv.us",
+        "ib4djbdiywb554ym7t4qdrw43i.srv.us",
+        "vehcdj664efetfrsolne5umanq.srv.us",
+        "2xpqgmymqv2rzhq5km37uu3eby.srv.us"
+      ],
+      "hostCount": 29,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/meana-global.ico",
+      "url": "https://v5e7rarihlgsjdpjreaqhfn5ga.srv.us/"
+    },
+    {
       "slug": "openweb-ninja",
       "name": "OpenWeb Ninja",
       "party": "1P",
@@ -2302,38 +2335,6 @@
       ],
       "logo": "/logos/oneshot-agent-api.svg",
       "url": "https://win.oneshotagent.com/v1/tools/lookup/company-care-quality"
-    },
-    {
-      "slug": "meana-global",
-      "name": "Meana Global",
-      "party": "1P",
-      "domain": "srv.us",
-      "category": "messaging",
-      "endpoints": 302,
-      "priced": 265,
-      "priceMin": 0,
-      "priceMedian": 0.01,
-      "networks": [
-        "Base",
-        "Solana"
-      ],
-      "hosts": [
-        "kb35w6gfexvf3opuzitq6cqdmm.srv.us",
-        "g5joilnmeep4ntz3nwezxt5dmu.srv.us",
-        "eueptuys6mlvzykd4egohsivnm.srv.us",
-        "pl345ggl4zodwapsakrhzck2ra.srv.us",
-        "gkyf2bs3b4p35hwwg5zzsnejeu.srv.us",
-        "ib4djbdiywb554ym7t4qdrw43i.srv.us",
-        "vehcdj664efetfrsolne5umanq.srv.us",
-        "2xpqgmymqv2rzhq5km37uu3eby.srv.us"
-      ],
-      "hostCount": 28,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/meana-global.ico",
-      "url": "https://v5e7rarihlgsjdpjreaqhfn5ga.srv.us/"
     },
     {
       "slug": "tanod",
@@ -2644,6 +2645,31 @@
       "url": "https://sol.blockrun.ai"
     },
     {
+      "slug": "x402-financial-data",
+      "name": "x402 Financial Data",
+      "party": "1P",
+      "domain": "x402financialdata.com",
+      "category": "messaging",
+      "endpoints": 223,
+      "priced": 223,
+      "priceMin": 0.005,
+      "priceMedian": 0.01,
+      "networks": [
+        "Base",
+        "Solana"
+      ],
+      "hosts": [
+        "x402financialdata.com"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/x402-financial-data.svg",
+      "url": "https://x402financialdata.com/memory/get"
+    },
+    {
       "slug": "xynaptic",
       "name": "Xynaptic",
       "party": "1P",
@@ -2667,31 +2693,6 @@
       ],
       "logo": "/logos/xynaptic.png",
       "url": "https://api.xynaptic.io/v1/watch-status"
-    },
-    {
-      "slug": "x402-financial-data",
-      "name": "x402 Financial Data",
-      "party": "1P",
-      "domain": "x402financialdata.com",
-      "category": "messaging",
-      "endpoints": 218,
-      "priced": 218,
-      "priceMin": 0.005,
-      "priceMedian": 0.01,
-      "networks": [
-        "Base",
-        "Solana"
-      ],
-      "hosts": [
-        "x402financialdata.com"
-      ],
-      "hostCount": 1,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/x402-financial-data.svg",
-      "url": "https://x402financialdata.com/memory/get"
     },
     {
       "slug": "stablesocial",
@@ -3712,6 +3713,31 @@
       "url": "https://api.bittuitive.ai/api/v1/data/stocks_pro"
     },
     {
+      "slug": "horizon-pulse",
+      "name": "Horizon Pulse",
+      "party": "1P",
+      "domain": "horizonpulse.dev",
+      "category": "compute",
+      "endpoints": 115,
+      "priced": 112,
+      "priceMin": 0.001892,
+      "priceMedian": 0.00946,
+      "networks": [
+        "Base",
+        "Solana"
+      ],
+      "hosts": [
+        "horizonpulse.dev"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/horizon-pulse.ico",
+      "url": "https://horizonpulse.dev/api/feedback"
+    },
+    {
       "slug": "1x402",
       "name": "1x402",
       "party": "1P",
@@ -4161,31 +4187,6 @@
       ],
       "logo": "/logos/agentic-portal.svg",
       "url": "https://agent.pocket.network/v1/agentsearch-web-render-v1"
-    },
-    {
-      "slug": "horizon-pulse",
-      "name": "Horizon Pulse",
-      "party": "1P",
-      "domain": "horizonpulse.dev",
-      "category": "data",
-      "endpoints": 95,
-      "priced": 92,
-      "priceMin": 0.001838,
-      "priceMedian": 0.009594499999999999,
-      "networks": [
-        "Base",
-        "Solana"
-      ],
-      "hosts": [
-        "horizonpulse.dev"
-      ],
-      "hostCount": 1,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/horizon-pulse.ico",
-      "url": "https://horizonpulse.dev/api/feedback"
     },
     {
       "slug": "chainray",
@@ -4855,6 +4856,30 @@
       ],
       "logo": "/logos/pay-per-call-apis-for-ai-agents.svg",
       "url": "https://grokzilla.shop/agents.md"
+    },
+    {
+      "slug": "agentpay",
+      "name": "AgentPay",
+      "party": "1P",
+      "domain": "agentpay.help",
+      "category": "messaging",
+      "endpoints": 74,
+      "priced": 74,
+      "priceMin": 0.002,
+      "priceMedian": 0.005,
+      "networks": [
+        "Base"
+      ],
+      "hosts": [
+        "agentpay.help"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/agentpay.ico",
+      "url": "https://agentpay.help/v1/game/reveal"
     },
     {
       "slug": "rever",
@@ -5716,30 +5741,6 @@
       ],
       "logo": "/logos/apex-runner.svg",
       "url": "https://apexrunner.ai/signals/whale-sentiment"
-    },
-    {
-      "slug": "agentpay",
-      "name": "AgentPay",
-      "party": "1P",
-      "domain": "agentpay.help",
-      "category": "messaging",
-      "endpoints": 54,
-      "priced": 54,
-      "priceMin": 0.002,
-      "priceMedian": 0.005,
-      "networks": [
-        "Base"
-      ],
-      "hosts": [
-        "agentpay.help"
-      ],
-      "hostCount": 1,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/agentpay.ico",
-      "url": "https://agentpay.help/v1/game/reveal"
     },
     {
       "slug": "true402-dev",
@@ -8498,6 +8499,31 @@
       "url": "https://api.agentsearchhq.com/x402/v1/news-search"
     },
     {
+      "slug": "aptu-dev",
+      "name": "aptu.dev",
+      "party": "1P",
+      "domain": "aptu.dev",
+      "category": "other",
+      "endpoints": 18,
+      "priced": 12,
+      "priceMin": 0.003,
+      "priceMedian": 0.005,
+      "networks": [
+        "Base",
+        "Solana"
+      ],
+      "hosts": [
+        "aptu.dev"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/aptu-dev.svg",
+      "url": "https://aptu.dev/v1/partner-verify"
+    },
+    {
       "slug": "ipintel-ai-x402-tools-api",
       "name": "IPIntel.ai x402 Tools API",
       "party": "1P",
@@ -8553,31 +8579,6 @@
       ],
       "logo": null,
       "url": "https://human.0000402.xyz/ask"
-    },
-    {
-      "slug": "aptu-dev",
-      "name": "aptu.dev",
-      "party": "1P",
-      "domain": "aptu.dev",
-      "category": "other",
-      "endpoints": 17,
-      "priced": 11,
-      "priceMin": 0.003,
-      "priceMedian": 0.005,
-      "networks": [
-        "Base",
-        "Solana"
-      ],
-      "hosts": [
-        "aptu.dev"
-      ],
-      "hostCount": 1,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/aptu-dev.svg",
-      "url": "https://aptu.dev/v1/x401-probe"
     },
     {
       "slug": "scry-wallet-intelligence",
@@ -9634,7 +9635,7 @@
         "ranked"
       ],
       "logo": "/logos/clash-of-coins.ico",
-      "url": "https://x402.clashofcoins.com/craft/x402/quote"
+      "url": "https://x402.clashofcoins.com/craft/x402/config"
     },
     {
       "slug": "clawfetch-ai",
