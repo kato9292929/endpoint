@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T16:04:15.154Z",
+  "generated_at": "2026-12-30T15:09:05.263Z",
   "status": "ok",
   "source": "data/endpoints_full.json.gz",
-  "scanned": 395578,
+  "scanned": 397177,
   "subset": false,
   "firstParty": [
     {
@@ -22,6 +22,24 @@
       "sampleId": "0a8a1a2ed6f52daf",
       "url": "https://x402.quicknode.com",
       "brand": "QuickNode"
+    },
+    {
+      "host": "public-api.birdeye.so",
+      "name": "Overview - Birdeye Data",
+      "count": 70,
+      "priced": 70,
+      "priceMedian": 0.003,
+      "topCategory": "trading",
+      "networks": [
+        "Solana"
+      ],
+      "sources": [
+        "pay-sh",
+        "x402scan"
+      ],
+      "sampleId": "0f2d22009a03ec4d",
+      "url": "https://public-api.birdeye.so",
+      "brand": "Birdeye"
     },
     {
       "host": "api.messari.io",
@@ -205,23 +223,6 @@
       "sampleId": "a88800ca31c41358",
       "url": "https://app.dynamicauth.com/api/v0",
       "brand": "Dynamic"
-    },
-    {
-      "host": "public-api.birdeye.so",
-      "name": "Birdeye Data",
-      "count": 1,
-      "priced": 1,
-      "priceMedian": 0.01,
-      "topCategory": "data",
-      "networks": [
-        "Solana"
-      ],
-      "sources": [
-        "pay-sh"
-      ],
-      "sampleId": "0f2d22009a03ec4d",
-      "url": "https://public-api.birdeye.so",
-      "brand": "Birdeye"
     },
     {
       "host": "x402.tavily.com",
