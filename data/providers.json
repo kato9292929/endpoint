@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30T15:09:05.263Z",
+  "generated_at": "2026-12-31T15:23:08.493Z",
   "status": "ok",
   "source": "data/endpoints_full.json.gz",
-  "scanned": 397177,
+  "scanned": 399613,
   "subset": false,
   "firstParty": [
     {

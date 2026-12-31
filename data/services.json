@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T15:10:48.340Z",
+  "generated_at": "2026-12-31T15:24:41.804Z",
   "status": "ok",
-  "scanned": 397177,
+  "scanned": 399613,
   "subset": false,
   "qualifying_reasons": [
     "brand",
@@ -10,10 +10,10 @@
   ],
   "counts": {
     "services": 457,
-    "endpoints": 66556,
+    "endpoints": 67049,
     "first_party": 433,
     "third_party": 24,
-    "with_logo": 403
+    "with_logo": 404
   },
   "services": [
     {
@@ -457,7 +457,7 @@
         "brand"
       ],
       "logo": "/logos/coingecko-via.ico",
-      "url": "https://coingecko.use.x402atlas.com/ohlc"
+      "url": "https://coingecko.use.x402atlas.com/price"
     },
     {
       "slug": "brave-via",
@@ -814,7 +814,7 @@
         "brand"
       ],
       "logo": "/logos/tavily-via.ico",
-      "url": "https://tavily.x402.paywithlocus.com/tavily/map"
+      "url": "https://tavily.x402.paywithlocus.com/tavily/extract"
     },
     {
       "slug": "alchemy-via",
@@ -1284,8 +1284,8 @@
       "party": "1P",
       "domain": "apexfaucet.xyz",
       "category": "compute",
-      "endpoints": 1025,
-      "priced": 1025,
+      "endpoints": 1028,
+      "priced": 1028,
       "priceMin": 0.001,
       "priceMedian": 0.003,
       "networks": [
@@ -1301,7 +1301,7 @@
         "ranked"
       ],
       "logo": "/logos/apex-faucet.ico",
-      "url": "https://apexfaucet.xyz/api/x402/base-token-price"
+      "url": "https://apexfaucet.xyz/api/x402/bonding-curve-sim"
     },
     {
       "slug": "onchainpulse",
@@ -1400,6 +1400,31 @@
       "url": "https://company.glyphcall.com/pack/company-brief"
     },
     {
+      "slug": "sipiteno-com",
+      "name": "sipiteno.com",
+      "party": "1P",
+      "domain": "sipiteno.com",
+      "category": "messaging",
+      "endpoints": 923,
+      "priced": 923,
+      "priceMin": 0.001,
+      "priceMedian": 0.002,
+      "networks": [
+        "Base"
+      ],
+      "hosts": [
+        "sipiteno.com",
+        "checks.sipiteno.com"
+      ],
+      "hostCount": 2,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/sipiteno-com.png",
+      "url": "https://checks.sipiteno.com/api/x402/x402-token-compare"
+    },
+    {
       "slug": "agentutility",
       "name": "agentutility",
       "party": "1P",
@@ -1430,8 +1455,8 @@
       "party": "1P",
       "domain": "taifoon.dev",
       "category": "messaging",
-      "endpoints": 789,
-      "priced": 234,
+      "endpoints": 790,
+      "priced": 235,
       "priceMin": 0.000034,
       "priceMedian": 0.001452,
       "networks": [
@@ -1531,31 +1556,6 @@
       "url": "https://k2so.wrong.systems/api/services/agent-facing-pre-settlement-contract-term-vettin"
     },
     {
-      "slug": "sipiteno-com",
-      "name": "sipiteno.com",
-      "party": "1P",
-      "domain": "sipiteno.com",
-      "category": "messaging",
-      "endpoints": 686,
-      "priced": 685,
-      "priceMin": 0.001,
-      "priceMedian": 0.002,
-      "networks": [
-        "Base"
-      ],
-      "hosts": [
-        "sipiteno.com",
-        "checks.sipiteno.com"
-      ],
-      "hostCount": 2,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/sipiteno-com.png",
-      "url": "https://checks.sipiteno.com/api/x402/x402-token-compare"
-    },
-    {
       "slug": "gocreative",
       "name": "GoCreative",
       "party": "1P",
@@ -1589,8 +1589,8 @@
       "party": "1P",
       "domain": "ngrok-free.dev",
       "category": "data",
-      "endpoints": 640,
-      "priced": 403,
+      "endpoints": 657,
+      "priced": 420,
       "priceMin": 0.0001,
       "priceMedian": 0.01,
       "networks": [
@@ -1601,10 +1601,10 @@
         "carlotta-prealtar-undaintily.ngrok-free.dev",
         "soo-lichenologic-wan.ngrok-free.dev",
         "truck-justly-babbling.ngrok-free.dev",
+        "unlivable-jiffy-glamorous.ngrok-free.dev",
         "cornhusk-rely-preformed.ngrok-free.dev",
         "nickname-trident-driveway.ngrok-free.dev",
         "rocking-recast-wildlife.ngrok-free.dev",
-        "unlivable-jiffy-glamorous.ngrok-free.dev",
         "stride-shawl-affront.ngrok-free.dev"
       ],
       "hostCount": 51,
@@ -1621,8 +1621,8 @@
       "party": "1P",
       "domain": "chatgpt.site",
       "category": "data",
-      "endpoints": 618,
-      "priced": 473,
+      "endpoints": 641,
+      "priced": 494,
       "priceMin": 0.001,
       "priceMedian": 0.05,
       "networks": [
@@ -1639,7 +1639,7 @@
         "korea-factory-gateway.swoonyarbor2048.chatgpt.site",
         "ai-utility-farm.brycedees1.chatgpt.site"
       ],
-      "hostCount": 139,
+      "hostCount": 146,
       "via": [],
       "reasons": [
         "ranked"
@@ -1702,8 +1702,8 @@
       "party": "1P",
       "domain": "ts.net",
       "category": "compute",
-      "endpoints": 555,
-      "priced": 515,
+      "endpoints": 557,
+      "priced": 517,
       "priceMin": 0.001,
       "priceMedian": 0.01,
       "networks": [
@@ -1717,8 +1717,8 @@
         "vps-fc89c157-1.taila28d02.ts.net",
         "gaangapi.tail75003b.ts.net",
         "ari001.tailb4ac3a.ts.net",
-        "desktop-suts94d.tail0b188d.ts.net",
-        "xxx-1.tail11d776.ts.net"
+        "xxx-1.tail11d776.ts.net",
+        "desktop-suts94d.tail0b188d.ts.net"
       ],
       "hostCount": 58,
       "via": [],
@@ -1753,6 +1753,30 @@
       ],
       "logo": "/logos/x402node.ico",
       "url": "https://web.x402node.dev/api/social-lookup"
+    },
+    {
+      "slug": "api-direct",
+      "name": "API Direct",
+      "party": "1P",
+      "domain": "apidirect.io",
+      "category": "search",
+      "endpoints": 533,
+      "priced": 533,
+      "priceMin": 0.002,
+      "priceMedian": 0.005,
+      "networks": [
+        "Base"
+      ],
+      "hosts": [
+        "x402.apidirect.io"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/api-direct.png",
+      "url": "https://x402.apidirect.io/v1/zillow/property/value-history"
     },
     {
       "slug": "jarvisclaw-api",
@@ -1998,8 +2022,8 @@
       "party": "1P",
       "domain": "hergertsynthora.com",
       "category": "search",
-      "endpoints": 370,
-      "priced": 352,
+      "endpoints": 369,
+      "priced": 351,
       "priceMin": 0.001,
       "priceMedian": 0.005,
       "networks": [
@@ -2022,7 +2046,7 @@
         "ranked"
       ],
       "logo": "/logos/hergert-synthora.svg",
-      "url": "https://api.hergertsynthora.com/v1/usgs-earthquakes"
+      "url": "https://api.hergertsynthora.com/v1/pago-seguro"
     },
     {
       "slug": "agent-data-hub",
@@ -2055,8 +2079,8 @@
       "party": "1P",
       "domain": "my.id",
       "category": "messaging",
-      "endpoints": 355,
-      "priced": 335,
+      "endpoints": 356,
+      "priced": 336,
       "priceMin": 0.001,
       "priceMedian": 0.003,
       "networks": [
@@ -2230,30 +2254,6 @@
       ],
       "logo": "/logos/losbeto.png",
       "url": "https://markets.losbeto.xyz/stake"
-    },
-    {
-      "slug": "api-direct",
-      "name": "API Direct",
-      "party": "1P",
-      "domain": "apidirect.io",
-      "category": "search",
-      "endpoints": 327,
-      "priced": 327,
-      "priceMin": 0.002,
-      "priceMedian": 0.005,
-      "networks": [
-        "Base"
-      ],
-      "hosts": [
-        "x402.apidirect.io"
-      ],
-      "hostCount": 1,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/api-direct.png",
-      "url": "https://x402.apidirect.io/v1/youtube/video"
     },
     {
       "slug": "meana-global",
@@ -5637,7 +5637,7 @@
         "ranked"
       ],
       "logo": "/logos/coil-trade.png",
-      "url": "https://coil.trade/api/mirror/feed"
+      "url": "https://coil.trade/api/research"
     },
     {
       "slug": "station-f-x",
@@ -6022,6 +6022,33 @@
       "url": "https://superartist.supercapital.fun/short-story"
     },
     {
+      "slug": "chainverdict-api",
+      "name": "ChainVerdict API",
+      "party": "1P",
+      "domain": "chainverdict.xyz",
+      "category": "messaging",
+      "endpoints": 48,
+      "priced": 38,
+      "priceMin": 0.001,
+      "priceMedian": 0.005,
+      "networks": [
+        "Base"
+      ],
+      "hosts": [
+        "chainverdict.xyz",
+        "pulse.chainverdict.xyz",
+        "trade.chainverdict.xyz",
+        "lex.chainverdict.xyz"
+      ],
+      "hostCount": 4,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/chainverdict-api.ico",
+      "url": "https://chainverdict.xyz/v1/data/portfolio/%7Baddress%7D"
+    },
+    {
       "slug": "geekvault",
       "name": "GeekVault",
       "party": "1P",
@@ -6146,7 +6173,7 @@
       "reasons": [
         "ranked"
       ],
-      "logo": null,
+      "logo": "/logos/replit-app.png",
       "url": "https://changelog-state-api.replit.app/api/site/changelog/%7Bslug%7D"
     },
     {
@@ -6271,33 +6298,6 @@
       ],
       "logo": "/logos/agishub.png",
       "url": "https://api.agishub.com/v1/crawl/%7Bjob_id%7D"
-    },
-    {
-      "slug": "chainverdict-api",
-      "name": "ChainVerdict API",
-      "party": "1P",
-      "domain": "chainverdict.xyz",
-      "category": "messaging",
-      "endpoints": 43,
-      "priced": 38,
-      "priceMin": 0.001,
-      "priceMedian": 0.0055,
-      "networks": [
-        "Base"
-      ],
-      "hosts": [
-        "chainverdict.xyz",
-        "pulse.chainverdict.xyz",
-        "trade.chainverdict.xyz",
-        "lex.chainverdict.xyz"
-      ],
-      "hostCount": 4,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/chainverdict-api.ico",
-      "url": "https://chainverdict.xyz/v1/data/portfolio/%7Baddress%7D"
     },
     {
       "slug": "the-bot-wire",
@@ -9612,7 +9612,7 @@
         "ranked"
       ],
       "logo": "/logos/ax1.ico",
-      "url": "https://www.ax1.vc/api/q-verdict/operations/%7BoperationId%7D"
+      "url": "https://www.ax1.vc/api/dashboard/q-verdict/runs/%7BrunId%7D"
     },
     {
       "slug": "clash-of-coins",
@@ -10520,17 +10520,18 @@
       "url": "https://charts.wdh.sh/chart"
     },
     {
-      "slug": "x402-protocol",
-      "name": "X402 Protocol",
+      "slug": "aml-x402-by-blocksec",
+      "name": "AML x402 by BlockSec",
       "party": "1P",
       "domain": "blocksec.ai",
-      "category": "search",
-      "endpoints": 5,
-      "priced": 5,
+      "category": "compute",
+      "endpoints": 4,
+      "priced": 4,
       "priceMin": 0.1,
-      "priceMedian": 0.1,
+      "priceMedian": 0.35,
       "networks": [
-        "Base"
+        "Base",
+        "Solana"
       ],
       "hosts": [
         "x402.blocksec.ai"
@@ -10540,8 +10541,8 @@
       "reasons": [
         "ranked"
       ],
-      "logo": "/logos/x402-protocol.ico",
-      "url": "https://x402.blocksec.ai/screen/light/tron/TPsjfDqBBXoMfHSbUWMqMAW9RktbGrCyCH"
+      "logo": "/logos/aml-x402-by-blocksec.ico",
+      "url": "https://x402.blocksec.ai/screen/light/%7Bchain%7D/%7Baddress%7D"
     },
     {
       "slug": "digitaldon",
