@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T16:00:31.412Z",
+  "generated_at": "2027-01-02T14:38:47.268Z",
   "status": "ok",
-  "scanned": 402117,
+  "scanned": 406973,
   "subset": false,
   "qualifying_reasons": [
     "brand",
@@ -10,7 +10,7 @@
   ],
   "counts": {
     "services": 457,
-    "endpoints": 67123,
+    "endpoints": 69873,
     "first_party": 433,
     "third_party": 24,
     "with_logo": 404
@@ -457,7 +457,7 @@
         "brand"
       ],
       "logo": "/logos/coingecko-via.ico",
-      "url": "https://coingecko.use.x402atlas.com/price"
+      "url": "https://coingecko.use.x402atlas.com/trending"
     },
     {
       "slug": "brave-via",
@@ -814,7 +814,7 @@
         "brand"
       ],
       "logo": "/logos/tavily-via.ico",
-      "url": "https://tavily.x402.paywithlocus.com/tavily/extract"
+      "url": "https://tavily.x402.paywithlocus.com/tavily/map"
     },
     {
       "slug": "alchemy-via",
@@ -1045,6 +1045,38 @@
       ],
       "logo": "/logos/unlockbot-api.ico",
       "url": "https://97jsr3ezywg4.hostc.app/api/bodacc-health"
+    },
+    {
+      "slug": "free-text-to-speech",
+      "name": "Free text to speech",
+      "party": "1P",
+      "domain": "glyphcall.com",
+      "category": "compute",
+      "endpoints": 3544,
+      "priced": 3536,
+      "priceMin": 0.001,
+      "priceMedian": 0.003,
+      "networks": [
+        "Base",
+        "Solana"
+      ],
+      "hosts": [
+        "lex.glyphcall.com",
+        "safety.glyphcall.com",
+        "glyphcall.com",
+        "api.glyphcall.com",
+        "company.glyphcall.com",
+        "crypto.glyphcall.com",
+        "stocks.glyphcall.com",
+        "web.glyphcall.com"
+      ],
+      "hostCount": 11,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/free-text-to-speech.svg",
+      "url": "https://company.glyphcall.com/company/firmographics"
     },
     {
       "slug": "m2mcent",
@@ -1284,8 +1316,8 @@
       "party": "1P",
       "domain": "apexfaucet.xyz",
       "category": "compute",
-      "endpoints": 1029,
-      "priced": 1029,
+      "endpoints": 1039,
+      "priced": 1039,
       "priceMin": 0.001,
       "priceMedian": 0.003,
       "networks": [
@@ -1301,7 +1333,7 @@
         "ranked"
       ],
       "logo": "/logos/apex-faucet.ico",
-      "url": "https://apexfaucet.xyz/api/x402/check-duplicate"
+      "url": "https://apexfaucet.xyz/api/x402/cors-header-gen"
     },
     {
       "slug": "onchainpulse",
@@ -1366,38 +1398,6 @@
       ],
       "logo": "/logos/forgemesh-io.png",
       "url": "https://notary.forgemesh.io/api/verify"
-    },
-    {
-      "slug": "free-text-to-speech",
-      "name": "Free text to speech",
-      "party": "1P",
-      "domain": "glyphcall.com",
-      "category": "compute",
-      "endpoints": 939,
-      "priced": 937,
-      "priceMin": 0.001,
-      "priceMedian": 0.003,
-      "networks": [
-        "Base",
-        "Solana"
-      ],
-      "hosts": [
-        "api.glyphcall.com",
-        "crypto.glyphcall.com",
-        "company.glyphcall.com",
-        "stocks.glyphcall.com",
-        "web.glyphcall.com",
-        "weather.glyphcall.com",
-        "compliance.glyphcall.com",
-        "tts.glyphcall.com"
-      ],
-      "hostCount": 8,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/free-text-to-speech.svg",
-      "url": "https://company.glyphcall.com/pack/company-brief"
     },
     {
       "slug": "sipiteno-com",
@@ -1486,8 +1486,8 @@
       "party": "1P",
       "domain": "minia2a.uk",
       "category": "search",
-      "endpoints": 719,
-      "priced": 719,
+      "endpoints": 721,
+      "priced": 721,
       "priceMin": 0.001,
       "priceMedian": 0.01,
       "networks": [
@@ -1512,8 +1512,8 @@
       "party": "1P",
       "domain": "chatgpt.site",
       "category": "data",
-      "endpoints": 698,
-      "priced": 533,
+      "endpoints": 707,
+      "priced": 536,
       "priceMin": 0.001,
       "priceMedian": 0.05,
       "networks": [
@@ -1530,7 +1530,7 @@
         "routecheck.abuzzpalm32.chatgpt.site",
         "usdc-quote-x402.colorfullavender32.chatgpt.site"
       ],
-      "hostCount": 150,
+      "hostCount": 152,
       "via": [],
       "reasons": [
         "ranked"
@@ -2046,7 +2046,7 @@
         "ranked"
       ],
       "logo": "/logos/hergert-synthora.svg",
-      "url": "https://api.hergertsynthora.com/v1/x402-preflight"
+      "url": "https://api.hergertsynthora.com/v1/payto-preflight"
     },
     {
       "slug": "agent-data-hub",
@@ -2261,8 +2261,8 @@
       "party": "1P",
       "domain": "srv.us",
       "category": "messaging",
-      "endpoints": 311,
-      "priced": 274,
+      "endpoints": 316,
+      "priced": 279,
       "priceMin": 0,
       "priceMedian": 0.01,
       "networks": [
@@ -2279,7 +2279,7 @@
         "vehcdj664efetfrsolne5umanq.srv.us",
         "2xpqgmymqv2rzhq5km37uu3eby.srv.us"
       ],
-      "hostCount": 29,
+      "hostCount": 30,
       "via": [],
       "reasons": [
         "ranked"
@@ -2414,6 +2414,31 @@
       "url": "https://api.glianalabs.com/v1/media/%7Bkey%7D"
     },
     {
+      "slug": "x402-bazaar",
+      "name": "x402 Bazaar",
+      "party": "1P",
+      "domain": "com.tr",
+      "category": "compute",
+      "endpoints": 288,
+      "priced": 288,
+      "priceMin": 0.001,
+      "priceMedian": 0.03,
+      "networks": [
+        "Base",
+        "Solana"
+      ],
+      "hosts": [
+        "402.com.tr"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/x402-bazaar.png",
+      "url": "https://402.com.tr/api/x402/buy-credits"
+    },
+    {
       "slug": "laevitas-api-v2",
       "name": "Laevitas API V2",
       "party": "1P",
@@ -2437,6 +2462,31 @@
       ],
       "logo": "/logos/laevitas-api-v2.ico",
       "url": "https://apiv2.laevitas.ch/api/v1/options/backtests"
+    },
+    {
+      "slug": "gadgethumans-api-hub",
+      "name": "GadgetHumans API Hub",
+      "party": "1P",
+      "domain": "gadgethumans.com",
+      "category": "data",
+      "endpoints": 261,
+      "priced": 257,
+      "priceMin": 0.002,
+      "priceMedian": 0.01,
+      "networks": [
+        "Base",
+        "Solana"
+      ],
+      "hosts": [
+        "api.gadgethumans.com"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/gadgethumans-api-hub.png",
+      "url": "https://api.gadgethumans.com/discovery"
     },
     {
       "slug": "adh",
@@ -2510,31 +2560,6 @@
       ],
       "logo": "/logos/vextorium.svg",
       "url": "https://api.vextorium.com/v1/chat/completions"
-    },
-    {
-      "slug": "x402-bazaar",
-      "name": "x402 Bazaar",
-      "party": "1P",
-      "domain": "com.tr",
-      "category": "messaging",
-      "endpoints": 239,
-      "priced": 239,
-      "priceMin": 0.002,
-      "priceMedian": 0.02,
-      "networks": [
-        "Base",
-        "Solana"
-      ],
-      "hosts": [
-        "402.com.tr"
-      ],
-      "hostCount": 1,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/x402-bazaar.png",
-      "url": "https://402.com.tr/api/x402/buy-credits"
     },
     {
       "slug": "zrok",
@@ -2794,31 +2819,6 @@
       ],
       "logo": "/logos/fastx402.ico",
       "url": "https://lab.fastx402.tools/token-units"
-    },
-    {
-      "slug": "gadgethumans-api-hub",
-      "name": "GadgetHumans API Hub",
-      "party": "1P",
-      "domain": "gadgethumans.com",
-      "category": "data",
-      "endpoints": 203,
-      "priced": 200,
-      "priceMin": 0.001,
-      "priceMedian": 0.002,
-      "networks": [
-        "Base",
-        "Solana"
-      ],
-      "hosts": [
-        "api.gadgethumans.com"
-      ],
-      "hostCount": 1,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/gadgethumans-api-hub.png",
-      "url": "https://api.gadgethumans.com/tools"
     },
     {
       "slug": "agentindex-x402",
@@ -4041,6 +4041,31 @@
       "url": "https://api.mangrovedeveloper.ai/api/v1/subscriptions/tiers"
     },
     {
+      "slug": "fiatdock",
+      "name": "FiatDock",
+      "party": "1P",
+      "domain": "fiatdock.com",
+      "category": "messaging",
+      "endpoints": 100,
+      "priced": 71,
+      "priceMin": 0.001,
+      "priceMedian": 0.003,
+      "networks": [
+        "Base",
+        "Solana"
+      ],
+      "hosts": [
+        "fiatdock.com"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/fiatdock.svg",
+      "url": "https://fiatdock.com/s/svc_002a3eb6-5760-42d0-9d83-6a0096a06bf2"
+    },
+    {
       "slug": "keeperhub",
       "name": "KeeperHub",
       "party": "1P",
@@ -4286,31 +4311,6 @@
       ],
       "logo": "/logos/arkham-api.png",
       "url": "https://api.arkm.com/x402/ws/session-info"
-    },
-    {
-      "slug": "fiatdock",
-      "name": "FiatDock",
-      "party": "1P",
-      "domain": "fiatdock.com",
-      "category": "messaging",
-      "endpoints": 91,
-      "priced": 62,
-      "priceMin": 0.001,
-      "priceMedian": 0.003,
-      "networks": [
-        "Base",
-        "Solana"
-      ],
-      "hosts": [
-        "fiatdock.com"
-      ],
-      "hostCount": 1,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/fiatdock.svg",
-      "url": "https://fiatdock.com/s/svc_674f4f1e-f943-4f3a-a3e3-e449e0d61ac8"
     },
     {
       "slug": "glim-sh",
@@ -4815,8 +4815,8 @@
       "party": "1P",
       "domain": "agentpay.help",
       "category": "messaging",
-      "endpoints": 76,
-      "priced": 76,
+      "endpoints": 77,
+      "priced": 77,
       "priceMin": 0.002,
       "priceMedian": 0.005,
       "networks": [
@@ -7089,6 +7089,31 @@
       "url": "https://www.t3rn.io/api/x402/resold/x402-botsmith-dev.x-trends"
     },
     {
+      "slug": "x-ray-pay-per-call",
+      "name": "X-RAY pay-per-call",
+      "party": "1P",
+      "domain": "x-ray.me",
+      "category": "messaging",
+      "endpoints": 32,
+      "priced": 32,
+      "priceMin": 0.005,
+      "priceMedian": 0.005,
+      "networks": [
+        "Base",
+        "Solana"
+      ],
+      "hosts": [
+        "mcp.x-ray.me"
+      ],
+      "hostCount": 1,
+      "via": [],
+      "reasons": [
+        "ranked"
+      ],
+      "logo": "/logos/x-ray-pay-per-call.png",
+      "url": "https://mcp.x-ray.me/x402/search_vacancies"
+    },
+    {
       "slug": "apistead",
       "name": "APIStead",
       "party": "1P",
@@ -7369,31 +7394,6 @@
       ],
       "logo": "/logos/tbs-digital-com.svg",
       "url": "https://company-x402.tbs-digital.com/health"
-    },
-    {
-      "slug": "x-ray-pay-per-call",
-      "name": "X-RAY pay-per-call",
-      "party": "1P",
-      "domain": "x-ray.me",
-      "category": "messaging",
-      "endpoints": 30,
-      "priced": 30,
-      "priceMin": 0.001,
-      "priceMedian": 0.005,
-      "networks": [
-        "Base",
-        "Solana"
-      ],
-      "hosts": [
-        "mcp.x-ray.me"
-      ],
-      "hostCount": 1,
-      "via": [],
-      "reasons": [
-        "ranked"
-      ],
-      "logo": "/logos/x-ray-pay-per-call.png",
-      "url": "https://mcp.x-ray.me/x402/get_landscape_brief"
     },
     {
       "slug": "cortexcloud",
